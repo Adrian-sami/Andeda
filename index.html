@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andeda - Data Analytics, Auditing & AI Solutions</title>
+    <title>Andeda S.L. — Data Analytics, AI & Business Consulting</title>
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <meta name="description" content="Expert data analytics and auditing services for financial institutions and startups">
+    <meta name="description" content="Andeda S.L. — international technology and business consulting firm headquartered in Malabo, Equatorial Guinea. Data Analytics, AI, Software & Web Development, Market Research, Marketing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
     <style>
-        /* CSS Reset and Base Styles */
+        /* ===== Executive Design System — Andeda S.L. ===== */
         * {
             margin: 0;
             padding: 0;
@@ -18,59 +21,98 @@
         }
 
         :root {
-            --primary-color: #0d3b2a; /* Dark green */
-            --secondary-color: #1a5c3d; /* Medium green */
-            --accent-color: #28a745; /* Bright green */
-            --accent-light: #5dd67a;
-            --dark-color: #111f19;
-            --light-color: #f8fff8;
-            --gray-color: #6c7a72;
-            --gray-light: #eef5f0;
-            --card-bg: #ffffff;
-            --card-shadow: 0 8px 30px rgba(13, 59, 42, 0.08);
-            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            --border-radius: 12px;
-            --section-padding: 100px 0;
-            --success-color: #28a745;
-            --danger-color: #dc3545;
-        }
+            /* Primary surfaces — alternating Obsidian <-> Alabaster */
+            --obsidian: #0B1120;        /* Deep midnight navy */
+            --obsidian-soft: #0F172A;   /* Slightly lifted obsidian */
+            --alabaster: #F8FAFC;       /* Crisp light */
+            --alabaster-soft: #F1F5F9;  /* Lifted light */
 
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+            /* Surface / Cards — Slate Charcoal */
+            --slate: #111827;
+            --slate-2: #1F2937;
+            --slate-3: #374151;
+
+            /* Primary Accent — Champagne Gold */
+            --gold: #D4AF37;
+            --gold-muted: #C59B27;
+            --gold-light: #E6C766;
+            --gold-glow: rgba(212, 175, 55, 0.18);
+
+            /* Secondary Accent — Electric Cobalt & Emerald (sparingly, AI/data badges) */
+            --cobalt: #2563EB;
+            --cobalt-soft: rgba(37, 99, 235, 0.14);
+            --emerald: #059669;
+            --emerald-soft: rgba(5, 150, 105, 0.14);
+
+            /* Text tokens */
+            --text-on-dark: #F8FAFC;
+            --text-on-dark-muted: rgba(248, 250, 252, 0.72);
+            --text-on-dark-faint: rgba(248, 250, 252, 0.5);
+            --text-on-light: #0B1120;
+            --text-on-light-muted: #475569;
+            --text-on-light-faint: #94A3B8;
+
+            /* Borders */
+            --border-dark: rgba(255, 255, 255, 0.08);
+            --border-dark-strong: rgba(255, 255, 255, 0.14);
+            --border-light: rgba(15, 23, 42, 0.08);
+            --border-light-strong: rgba(15, 23, 42, 0.14);
+
+            /* Status */
+            --success-color: #10B981;
+            --danger-color: #EF4444;
+
+            /* Effects */
+            --radius: 14px;
+            --radius-sm: 10px;
+            --radius-pill: 999px;
+            --transition: all 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+            --transition-fast: all 0.2s ease;
+            --shadow-card-dark: 0 10px 40px rgba(0, 0, 0, 0.35);
+            --shadow-card-light: 0 10px 40px rgba(15, 23, 42, 0.08);
+            --shadow-hover-glow: 0 24px 60px rgba(212, 175, 55, 0.18);
+            --section-padding: 140px 0;
+        }
 
         html {
             scroll-behavior: smooth;
         }
 
         body {
-            background-color: var(--light-color);
-            color: var(--dark-color);
-            line-height: 1.7;
+            background-color: var(--obsidian);
+            color: var(--text-on-dark);
+            line-height: 1.6;
             overflow-x: hidden;
             font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
             transition: var(--transition);
         }
 
         .container {
             width: 100%;
-            max-width: 1200px;
+            max-width: 1240px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 32px;
         }
 
         section {
             padding: var(--section-padding);
+            position: relative;
         }
 
+        /* ===== Typography ===== */
         h1, h2, h3, h4, h5 {
+            font-family: 'Sora', 'Inter', sans-serif;
             font-weight: 700;
-            line-height: 1.2;
+            line-height: 1.15;
             margin-bottom: 1.5rem;
-            color: var(--primary-color);
+            letter-spacing: -0.02em;
         }
 
         h1 {
-            font-size: 3.5rem;
-            letter-spacing: -0.5px;
+            font-size: 4rem;
+            font-weight: 700;
         }
 
         h2 {
@@ -78,118 +120,103 @@
             text-align: center;
             margin-bottom: 3.5rem;
             position: relative;
-            letter-spacing: -0.3px;
         }
 
         h2:after {
             content: '';
             position: absolute;
-            width: 100px;
-            height: 5px;
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
-            bottom: -15px;
+            width: 64px;
+            height: 3px;
+            background: var(--gold);
+            bottom: -18px;
             left: 50%;
             transform: translateX(-50%);
-            border-radius: 5px;
+            border-radius: 3px;
         }
 
         h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1.2rem;
-        }
-
-        h4 {
-            font-size: 1.4rem;
+            font-size: 1.5rem;
             margin-bottom: 1rem;
         }
 
+        h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.85rem;
+            letter-spacing: -0.01em;
+        }
+
         p {
-            margin-bottom: 1.5rem;
-            color: var(--gray-color);
-            font-size: 1.1rem;
-            line-height: 1.8;
+            margin-bottom: 1.25rem;
+            font-size: 1.05rem;
+            line-height: 1.7;
         }
 
         .lead {
             font-size: 1.3rem;
             font-weight: 400;
-            color: var(--secondary-color);
+            line-height: 1.55;
         }
 
-        .text-center {
-            text-align: center;
-        }
+        .text-center { text-align: center; }
 
+        /* ===== Buttons ===== */
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             padding: 16px 32px;
-            border-radius: var(--border-radius);
+            border-radius: var(--radius-sm);
             text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
+            font-family: 'Sora', 'Inter', sans-serif;
+            letter-spacing: -0.01em;
             transition: var(--transition);
-            border: none;
+            border: 1px solid transparent;
             cursor: pointer;
             text-align: center;
             gap: 10px;
             position: relative;
             overflow: hidden;
-            z-index: 1;
-        }
-
-        .btn:after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(255, 255, 255, 0.1);
-            transform: translateX(-100%);
-            transition: transform 0.4s ease;
-            z-index: -1;
-        }
-
-        .btn:hover:after {
-            transform: translateX(0);
         }
 
         .btn-primary {
-            background-color: var(--primary-color);
-            color: white;
-            box-shadow: 0 5px 15px rgba(13, 59, 42, 0.2);
+            background: var(--gold);
+            color: var(--obsidian);
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
         }
 
         .btn-primary:hover {
-            background-color: var(--secondary-color);
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(13, 59, 42, 0.3);
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(212, 175, 55, 0.35);
         }
 
         .btn-secondary {
-            background-color: transparent;
-            color: var(--primary-color);
-            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--text-on-dark);
+            border: 1px solid var(--border-dark-strong);
+            backdrop-filter: blur(8px);
         }
 
         .btn-secondary:hover {
-            background-color: var(--primary-color);
-            color: white;
-            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.04);
+            border-color: var(--gold);
+            color: var(--gold);
+            transform: translateY(-2px);
         }
 
         .btn-accent {
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
-            color: white;
+            background: var(--gold);
+            color: var(--obsidian);
             font-weight: 700;
-            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
         }
 
         .btn-accent:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 25px rgba(40, 167, 69, 0.4);
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(212, 175, 55, 0.35);
         }
 
         .btn-sm {
@@ -197,57 +224,66 @@
             font-size: 0.9rem;
         }
 
-        /* Header & Navigation */
+        /* ===== Header & Navigation ===== */
         header {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             z-index: 1000;
-            background-color: rgba(248, 255, 248, 0.95);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 2px 20px rgba(13, 59, 42, 0.05);
+            background: rgba(11, 17, 32, 0.7);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border-dark);
             transition: var(--transition);
         }
 
         header.scrolled {
-            padding: 5px 0;
-            background-color: rgba(248, 255, 248, 0.98);
-            box-shadow: 0 5px 30px rgba(13, 59, 42, 0.1);
+            background: rgba(11, 17, 32, 0.92);
+            border-bottom-color: var(--border-dark-strong);
         }
 
         .header-container {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 0;
+            padding: 18px 0;
         }
 
         .logo {
-            height: 100px;
-            width: 250px;
+            height: 56px;
+            width: auto;
+            display: flex;
+            align-items: center;
             transition: var(--transition);
         }
-        
+
         .logo img {
-            height: 100%;
-            width: 250px;
-            object-fit: cover;
-            margin-bottom: 0%;
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            filter: brightness(0) invert(1);
+            transition: var(--transition);
         }
-        
+
+        header.scrolled .logo img {
+            height: 48px;
+        }
+
         nav ul {
             display: flex;
             list-style: none;
-            gap: 1.5rem;
+            gap: 2rem;
             align-items: center;
         }
 
         nav ul li a {
             text-decoration: none;
-            color: var(--dark-color);
-            font-weight: 600;
-            font-size: 1rem;
+            color: var(--text-on-dark-muted);
+            font-weight: 500;
+            font-size: 0.95rem;
+            font-family: 'Sora', 'Inter', sans-serif;
+            letter-spacing: -0.01em;
             transition: var(--transition);
             padding: 8px 0;
             position: relative;
@@ -257,34 +293,34 @@
             content: '';
             position: absolute;
             width: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
+            height: 2px;
+            background: var(--gold);
             bottom: 0;
             left: 0;
             transition: var(--transition);
-            border-radius: 3px;
+            border-radius: 2px;
         }
 
         nav ul li a:hover {
-            color: var(--primary-color);
+            color: var(--text-on-dark);
         }
 
         nav ul li a:hover:after {
             width: 100%;
         }
 
-        /* Language Selector Styles */
-        .language-selector {
-            position: relative;
-        }
+        /* Language Selector */
+        .language-selector { position: relative; }
 
         .language-btn {
-            background: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: var(--border-radius);
-            font-weight: 600;
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-on-dark);
+            border: 1px solid var(--border-dark-strong);
+            padding: 9px 16px;
+            border-radius: var(--radius-sm);
+            font-weight: 500;
+            font-size: 0.9rem;
+            font-family: 'Sora', 'Inter', sans-serif;
             cursor: pointer;
             display: flex;
             align-items: center;
@@ -293,25 +329,30 @@
         }
 
         .language-btn:hover {
-            background: var(--secondary-color);
-            transform: translateY(-2px);
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold);
+            color: var(--gold);
         }
 
         .language-dropdown {
             position: absolute;
-            top: 100%;
+            top: calc(100% + 8px);
             right: 0;
-            background: white;
-            border-radius: var(--border-radius);
-            box-shadow: var(--card-shadow);
-            min-width: 150px;
+            background: var(--slate);
+            border: 1px solid var(--border-dark-strong);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-card-dark);
+            backdrop-filter: blur(18px);
+            min-width: 160px;
             opacity: 0;
             visibility: hidden;
-            transform: translateY(10px);
+            transform: translateY(8px);
             transition: var(--transition);
             z-index: 100;
+            overflow: hidden;
         }
 
+        .language-dropdown.visible,
         .language-selector:hover .language-dropdown {
             opacity: 1;
             visibility: visible;
@@ -320,34 +361,30 @@
 
         .language-option {
             display: block;
-            padding: 12px 15px;
+            padding: 12px 18px;
             text-decoration: none;
-            color: var(--dark-color);
-            transition: var(--transition);
-            border-bottom: 1px solid var(--gray-light);
+            color: var(--text-on-dark-muted);
+            transition: var(--transition-fast);
             cursor: pointer;
-        }
-
-        .language-option:last-child {
-            border-bottom: none;
+            font-size: 0.95rem;
         }
 
         .language-option:hover {
-            background: var(--gray-light);
-            color: var(--primary-color);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--gold);
         }
 
         .language-option.active {
-            background: var(--primary-color);
-            color: white;
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--gold);
         }
 
         .mobile-menu-btn {
             display: none;
             background: none;
             border: none;
-            font-size: 1.5rem;
-            color: var(--primary-color);
+            font-size: 1.4rem;
+            color: var(--text-on-dark);
             cursor: pointer;
             z-index: 1001;
         }
@@ -356,15 +393,18 @@
         .translation-notification {
             position: fixed;
             top: 100px;
-            right: 20px;
-            background: var(--primary-color);
-            color: white;
-            padding: 15px 25px;
-            border-radius: var(--border-radius);
+            right: 24px;
+            background: var(--slate);
+            color: var(--text-on-dark);
+            border: 1px solid var(--border-dark-strong);
+            padding: 14px 22px;
+            border-radius: var(--radius-sm);
             z-index: 10000;
-            box-shadow: var(--card-shadow);
+            box-shadow: var(--shadow-card-dark);
+            backdrop-filter: blur(18px);
             animation: fadeInOut 3s ease;
             display: none;
+            font-size: 0.95rem;
         }
 
         @keyframes fadeInOut {
@@ -374,104 +414,115 @@
             100% { opacity: 0; transform: translateY(-20px); }
         }
 
-        /* More Details Button Styles */
+        /* More Details Button */
         .more-details-btn {
-            margin-top: 20px;
+            margin-top: 24px;
             display: inline-flex;
             align-items: center;
             gap: 8px;
             background: transparent;
-            border: 2px solid var(--accent-color);
-            color: var(--accent-color);
-            padding: 10px 20px;
-            border-radius: var(--border-radius);
+            border: 1px solid var(--border-light-strong);
+            color: var(--text-on-light);
+            padding: 11px 22px;
+            border-radius: var(--radius-sm);
             font-weight: 600;
+            font-family: 'Sora', 'Inter', sans-serif;
+            font-size: 0.95rem;
             cursor: pointer;
             transition: var(--transition);
         }
 
         .more-details-btn:hover {
-            background: var(--accent-color);
-            color: white;
-            transform: translateY(-3px);
+            background: var(--gold);
+            color: var(--obsidian);
+            border-color: var(--gold);
+            transform: translateY(-2px);
         }
 
         .details-content {
             max-height: 0;
             overflow: hidden;
-            transition: max-height 0.5s ease, opacity 0.5s ease;
+            transition: max-height 0.55s ease, opacity 0.5s ease;
             opacity: 0;
             margin-top: 0;
         }
 
         .details-content.expanded {
-            max-height: 1000px;
+            max-height: 1400px;
             opacity: 1;
-            margin-top: 30px;
+            margin-top: 28px;
         }
 
         .details-content h4 {
-            color: var(--secondary-color);
-            margin-top: 25px;
+            color: var(--gold);
+            margin-top: 26px;
             margin-bottom: 10px;
+            font-family: 'Sora', 'Inter', sans-serif;
         }
 
         .details-content ul {
-            margin-left: 20px;
+            margin-left: 18px;
             margin-bottom: 20px;
         }
 
         .details-content li {
             margin-bottom: 8px;
-            color: var(--gray-color);
+            color: var(--text-on-light-muted);
+            line-height: 1.65;
         }
 
-        /* Hero Section */
+        /* ===== Hero Section ===== */
         .hero {
-            padding: 200px 0 120px;
-            background: linear-gradient(135deg, var(--light-color) 0%, #e8f5e9 100%);
-            background-image: url(images/image.png);
+            padding: 220px 0 140px;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.10) 0%, transparent 50%),
+                var(--obsidian);
             position: relative;
             overflow: hidden;
-        }
-
-        .hero-bg-canvas {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 1;
+            border-bottom: 1px solid var(--border-dark);
         }
 
         .hero-content {
             position: relative;
             z-index: 2;
-            max-width: 850px;
+            max-width: 920px;
         }
 
         .hero h1 {
-            font-size: 3.8rem;
-            margin-bottom: 1.5rem;
-            color: white;
-            line-height: 1.1;
+            font-size: 4.25rem;
+            margin-bottom: 1.75rem;
+            color: var(--text-on-dark);
+            line-height: 1.08;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        .hero h1 .accent {
+            color: var(--gold);
         }
 
         .hero p.lead {
-            font-size: 1.4rem;
+            font-size: 1.35rem;
             margin-bottom: 2.5rem;
-            color: white;
-            max-width: 700px;
+            color: var(--text-on-dark-muted);
+            max-width: 780px;
+            line-height: 1.6;
+        }
+
+        .hero p.lead strong {
+            color: var(--text-on-dark);
+            font-weight: 600;
         }
 
         .hero-btns {
             display: flex;
-            gap: 20px;
-            margin-top: 40px;
+            gap: 18px;
+            margin-top: 36px;
             flex-wrap: wrap;
         }
 
-        /* Floating Shapes Animation */
+        /* Floating Shapes */
         .floating-shapes {
             position: absolute;
             top: 0;
@@ -480,52 +531,58 @@
             height: 100%;
             overflow: hidden;
             z-index: 1;
+            pointer-events: none;
         }
 
         .shape {
             position: absolute;
-            background: rgba(40, 167, 69, 0.05);
             border-radius: 50%;
         }
 
         .shape:nth-child(1) {
-            width: 300px;
-            height: 300px;
-            top: -150px;
-            right: -100px;
-            background: radial-gradient(circle, rgba(40, 167, 69, 0.1) 0%, rgba(40, 167, 69, 0) 70%);
+            width: 380px;
+            height: 380px;
+            top: -180px;
+            right: -120px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, rgba(212, 175, 55, 0) 70%);
         }
 
         .shape:nth-child(2) {
-            width: 200px;
-            height: 200px;
-            bottom: -50px;
-            left: -50px;
-            background: radial-gradient(circle, rgba(13, 59, 42, 0.08) 0%, rgba(13, 59, 42, 0) 70%);
+            width: 260px;
+            height: 260px;
+            bottom: -80px;
+            left: -80px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.10) 0%, rgba(37, 99, 235, 0) 70%);
         }
 
         .shape:nth-child(3) {
-            width: 150px;
-            height: 150px;
-            top: 30%;
-            right: 20%;
-            background: radial-gradient(circle, rgba(93, 214, 122, 0.08) 0%, rgba(93, 214, 122, 0) 70%);
+            width: 180px;
+            height: 180px;
+            top: 35%;
+            right: 18%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.07) 0%, rgba(212, 175, 55, 0) 70%);
         }
 
-        /* About Section */
+        /* ===== About Section ===== */
         .about {
-            background-color: white;
+            background-color: var(--alabaster);
+            color: var(--text-on-light);
         }
+
+        .about h2, .about h3, .about h4 { color: var(--text-on-light); }
+        .about p { color: var(--text-on-light-muted); }
+        .about .lead { color: var(--text-on-light); }
 
         .about-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 60px;
+            gap: 72px;
             align-items: center;
         }
 
         .about-text h2 {
             text-align: left;
+            font-size: 2.6rem;
         }
 
         .about-text h2:after {
@@ -536,47 +593,50 @@
         .about-stats {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
+            gap: 16px;
             margin-top: 40px;
         }
 
         .stat-item {
             text-align: center;
-            padding: 25px 15px;
-            background: var(--gray-light);
-            border-radius: var(--border-radius);
+            padding: 28px 18px;
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
             transition: var(--transition);
-            border: 1px solid transparent;
         }
 
         .stat-item:hover {
-            transform: translateY(-8px);
-            box-shadow: var(--card-shadow);
-            border-color: var(--accent-light);
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 18px 40px rgba(212, 175, 55, 0.12);
         }
 
         .stat-number {
-            font-size: 2.8rem;
-            font-weight: 800;
-            color: var(--primary-color);
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: var(--obsidian);
             display: block;
             line-height: 1;
             margin-bottom: 10px;
-            font-family: 'Inter', sans-serif;
+            font-family: 'Sora', sans-serif;
+            letter-spacing: -0.02em;
         }
 
         .stat-label {
-            font-size: 0.95rem;
-            color: var(--gray-color);
-            font-weight: 600;
-            letter-spacing: 0.5px;
+            font-size: 0.9rem;
+            color: var(--text-on-light-muted);
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
         }
 
         .about-image {
             position: relative;
-            border-radius: var(--border-radius);
+            border-radius: var(--radius);
             overflow: hidden;
-            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-card-light);
         }
 
         .about-image:before {
@@ -586,7 +646,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, rgba(13, 59, 42, 0.1), rgba(40, 167, 69, 0.05));
+            background: linear-gradient(135deg, rgba(11, 17, 32, 0.18), rgba(212, 175, 55, 0.06));
             z-index: 1;
         }
 
@@ -594,35 +654,27 @@
             width: 100%;
             height: auto;
             display: block;
-            transition: transform 0.5s ease;
+            transition: transform 0.6s ease;
         }
 
         .about-image:hover img {
-            transform: scale(1.05);
+            transform: scale(1.04);
         }
 
-        /* Services Section */
+        /* ===== Services Section ===== */
         .services {
-            background-color: var(--gray-light);
+            background-color: var(--obsidian);
+            color: var(--text-on-dark);
             position: relative;
             overflow: hidden;
         }
 
-        .services:before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%231a5c3d' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
-            opacity: 0.3;
-        }
+        .services h2 { color: var(--text-on-dark); }
 
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
+            gap: 24px;
             position: relative;
             z-index: 2;
         }
@@ -632,25 +684,27 @@
         }
 
         .service-card {
-            background: var(--card-bg);
-            border-radius: var(--border-radius);
-            padding: 40px 30px;
-            box-shadow: var(--card-shadow);
+            background: rgba(17, 24, 39, 0.55);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius);
+            padding: 44px 32px;
             transition: var(--transition);
-            text-align: center;
-            border-top: 5px solid transparent;
+            text-align: left;
             position: relative;
             overflow: hidden;
         }
 
+        /* Subtle top accent that fades in on hover */
         .service-card:before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
-            height: 5px;
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
             transform: scaleX(0);
             transform-origin: left;
             transition: transform 0.5s ease;
@@ -660,103 +714,124 @@
             transform: scaleX(1);
         }
 
+        /* Gentle lift + accent border glow on hover */
         .service-card:hover {
-            transform: translateY(-12px);
-            box-shadow: 0 20px 40px rgba(13, 59, 42, 0.12);
-        }
-
-        .service-card:nth-child(1) {
-            border-top-color: var(--secondary-color);
-        }
-
-        .service-card:nth-child(2) {
-            border-top-color: var(--accent-color);
-        }
-
-        .service-card:nth-child(3) {
-            border-top-color: #0d3b2a;
-        }
-
-        .service-card:nth-child(4) {
-            border-top-color: #5dd67a;
-        }
-
-        .service-card:nth-child(5) {
-            border-top-color: #1a5c3d;
-        }
-
-        .service-card:nth-child(6) {
-            border-top-color: #2e8b57;
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: var(--shadow-hover-glow),
+                        0 0 0 1px var(--gold);
+            background: rgba(31, 41, 55, 0.7);
         }
 
         .service-icon {
-            font-size: 3.2rem;
-            margin-bottom: 25px;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            display: inline-block;
+            font-size: 2rem;
+            margin-bottom: 22px;
+            color: var(--gold);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            background: rgba(212, 175, 55, 0.10);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: rgba(212, 175, 55, 0.18);
+            border-color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        /* AI / data pillar badge — secondary accent used sparingly */
+        .service-card.is-ai .service-icon {
+            color: var(--cobalt);
+            background: var(--cobalt-soft);
+            border-color: rgba(37, 99, 235, 0.35);
+        }
+        .service-card.is-ai:hover .service-icon {
+            background: rgba(37, 99, 235, 0.22);
+            border-color: var(--cobalt);
+        }
+        .service-card.is-data .service-icon {
+            color: var(--emerald);
+            background: var(--emerald-soft);
+            border-color: rgba(5, 150, 105, 0.35);
+        }
+        .service-card.is-data:hover .service-icon {
+            background: rgba(5, 150, 105, 0.22);
+            border-color: var(--emerald);
         }
 
         .service-card h3 {
-            font-size: 1.6rem;
-            margin-bottom: 15px;
-            min-height: 60px;
+            font-size: 1.35rem;
+            margin-bottom: 12px;
+            min-height: 32px;
+            color: var(--text-on-dark);
             display: flex;
             align-items: center;
-            justify-content: center;
+            letter-spacing: -0.02em;
         }
 
         .service-card p {
-            color: var(--gray-color);
-            font-size: 1.05rem;
-            margin-bottom: 20px;
+            color: var(--text-on-dark-muted);
+            font-size: 1rem;
+            margin-bottom: 22px;
+            line-height: 1.65;
         }
 
         .service-tags {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
-            justify-content: center;
-            margin-top: 20px;
+            margin-top: 18px;
         }
 
         .service-tag {
-            background: var(--gray-light);
-            color: var(--secondary-color);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-on-dark-muted);
             padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-pill);
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.01em;
         }
 
-        /* Marquee for services */
+        /* Marquee */
         .marquee-container {
             overflow: hidden;
-            background: rgba(13, 59, 42, 0.03);
-            border-radius: var(--border-radius);
-            padding: 20px 0;
-            margin: 40px 0;
-            border: 1px solid rgba(13, 59, 42, 0.05);
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius);
+            padding: 22px 0;
+            margin: 56px 0 0;
+            backdrop-filter: blur(8px);
         }
 
         .marquee {
             display: flex;
             animation: marquee 30s linear infinite;
+            white-space: nowrap;
         }
 
         .marquee-item {
             display: flex;
             align-items: center;
-            padding: 0 30px;
+            padding: 0 32px;
             white-space: nowrap;
-            font-weight: 600;
-            color: var(--secondary-color);
+            font-weight: 500;
+            font-family: 'Sora', 'Inter', sans-serif;
+            font-size: 0.95rem;
+            color: var(--text-on-dark-muted);
+            letter-spacing: -0.01em;
         }
 
         .marquee-item i {
             margin-right: 10px;
-            color: var(--accent-color);
+            color: var(--gold);
+            font-size: 0.85rem;
         }
 
         @keyframes marquee {
@@ -764,29 +839,32 @@
             100% { transform: translateX(-50%); }
         }
 
-        /* Process Section */
+        /* ===== Process Section ===== */
         .process {
-            background-color: white;
+            background-color: var(--alabaster);
+            color: var(--text-on-light);
         }
+
+        .process h2 { color: var(--text-on-light); }
+        .process p { color: var(--text-on-light-muted); }
 
         .process-steps {
             display: flex;
             justify-content: space-between;
             position: relative;
-            margin-top: 50px;
+            margin-top: 60px;
             flex-wrap: wrap;
         }
 
         .process-steps:before {
             content: '';
             position: absolute;
-            top: 50px;
-            left: 0;
-            width: 100%;
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
+            top: 44px;
+            left: 5%;
+            width: 90%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold-muted), transparent);
             z-index: 1;
-            border-radius: 3px;
         }
 
         .process-step {
@@ -794,71 +872,65 @@
             z-index: 2;
             text-align: center;
             flex: 1;
-            padding: 0 15px;
+            padding: 0 18px;
             min-width: 200px;
             margin-bottom: 30px;
         }
 
         .step-number {
-            width: 100px;
-            height: 100px;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
+            width: 88px;
+            height: 88px;
+            background: #FFFFFF;
+            color: var(--obsidian);
+            border: 1px solid var(--border-light-strong);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            font-weight: 800;
-            margin: 0 auto 25px;
+            font-size: 1.75rem;
+            font-weight: 700;
+            font-family: 'Sora', sans-serif;
+            margin: 0 auto 22px;
             transition: var(--transition);
-            box-shadow: 0 10px 20px rgba(13, 59, 42, 0.2);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
             position: relative;
             z-index: 2;
         }
 
-        .step-number:after {
-            content: '';
-            position: absolute;
-            top: -5px;
-            left: -5px;
-            right: -5px;
-            bottom: -5px;
-            background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
-            border-radius: 50%;
-            z-index: -1;
-            opacity: 0;
-            transition: var(--transition);
-        }
-
         .process-step:hover .step-number {
-            transform: scale(1.1) rotate(5deg);
-        }
-
-        .process-step:hover .step-number:after {
-            opacity: 1;
+            transform: translateY(-4px);
+            border-color: var(--gold);
+            color: var(--gold-muted);
+            box-shadow: 0 14px 36px rgba(212, 175, 55, 0.20);
         }
 
         .step-title {
-            font-size: 1.4rem;
-            margin-bottom: 15px;
-            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--text-on-light);
+            font-family: 'Sora', 'Inter', sans-serif;
+            letter-spacing: -0.02em;
         }
 
         .step-description {
-            font-size: 1rem;
-            color: var(--gray-color);
+            font-size: 0.98rem;
+            color: var(--text-on-light-muted);
+            line-height: 1.6;
         }
 
-        /* Benefits Section */
+        /* ===== Benefits Section ===== */
         .benefits {
-            background-color: var(--gray-light);
+            background-color: var(--obsidian);
+            color: var(--text-on-dark);
+            position: relative;
         }
+
+        .benefits h2 { color: var(--text-on-dark); }
 
         .benefits-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            gap: 24px;
         }
 
         .benefits-grid.fixed-layout {
@@ -866,12 +938,14 @@
         }
 
         .benefit-card {
-            background: var(--card-bg);
-            border-radius: var(--border-radius);
+            background: rgba(17, 24, 39, 0.55);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius);
             padding: 40px 30px;
-            box-shadow: var(--card-shadow);
             transition: var(--transition);
-            text-align: center;
+            text-align: left;
             position: relative;
             overflow: hidden;
         }
@@ -881,241 +955,304 @@
             position: absolute;
             top: 0;
             left: 0;
-            width: 5px;
+            width: 3px;
             height: 100%;
-            background: linear-gradient(to bottom, var(--accent-color), var(--accent-light));
-            transition: width 0.3s ease;
+            background: linear-gradient(to bottom, var(--gold), var(--gold-muted));
+            opacity: 0.7;
+            transition: var(--transition);
         }
 
         .benefit-card:hover:before {
-            width: 8px;
+            opacity: 1;
+            width: 4px;
         }
 
         .benefit-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(13, 59, 42, 0.12);
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: var(--shadow-hover-glow);
+            background: rgba(31, 41, 55, 0.7);
         }
 
         .benefit-icon {
-            font-size: 3rem;
-            margin-bottom: 25px;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            display: inline-block;
+            font-size: 1.75rem;
+            margin-bottom: 22px;
+            color: var(--gold);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            background: rgba(212, 175, 55, 0.10);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: var(--radius-sm);
         }
 
-        /* Industries Section */
-        .industries {
-            background-color: white;
+        .benefit-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--text-on-dark);
+            letter-spacing: -0.02em;
         }
+
+        .benefit-card p {
+            color: var(--text-on-dark-muted);
+            font-size: 0.98rem;
+            line-height: 1.65;
+            margin-bottom: 0;
+        }
+
+        /* ===== Industries Section ===== */
+        .industries {
+            background-color: var(--alabaster);
+            color: var(--text-on-light);
+        }
+
+        .industries h2 { color: var(--text-on-light); }
 
         .industries-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
+            gap: 22px;
         }
 
         .industry-item {
-            background: var(--gray-light);
-            padding: 30px 20px;
-            border-radius: var(--border-radius);
-            text-align: center;
+            background: #FFFFFF;
+            padding: 34px 26px;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius);
+            text-align: left;
             transition: var(--transition);
-            border: 2px solid transparent;
             position: relative;
             overflow: hidden;
-        }
-
-        .industry-item:before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            opacity: 0;
-            transition: var(--transition);
-            z-index: 1;
-        }
-
-        .industry-item:hover:before {
-            opacity: 1;
         }
 
         .industry-item:hover {
-            transform: translateY(-8px);
-            border-color: var(--accent-color);
-            box-shadow: var(--card-shadow);
-        }
-
-        .industry-item h4, .industry-item p {
-            position: relative;
-            z-index: 2;
-            transition: color 0.3s ease;
-        }
-
-        .industry-item:hover h4 {
-            color: white;
-        }
-
-        .industry-item:hover p {
-            color: rgba(255, 255, 255, 0.9);
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 18px 40px rgba(212, 175, 55, 0.12);
         }
 
         .industry-item h4 {
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-            color: var(--primary-color);
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+            color: var(--text-on-light);
+            font-family: 'Sora', 'Inter', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        .industry-item p {
+            font-size: 0.95rem;
+            color: var(--text-on-light-muted);
+            margin-bottom: 0;
+            line-height: 1.6;
         }
 
         .industry-icon {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-            color: var(--accent-color);
-            position: relative;
-            z-index: 2;
+            font-size: 1.5rem;
+            margin-bottom: 18px;
+            color: var(--gold-muted);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
         }
 
-        /* Contact Section */
+        .industry-item:hover .industry-icon {
+            background: rgba(212, 175, 55, 0.14);
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        /* ===== Contact Section ===== */
         .contact {
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-            color: white;
+            background:
+                radial-gradient(circle at 10% 10%, rgba(212, 175, 55, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 90% 90%, rgba(37, 99, 235, 0.10) 0%, transparent 50%),
+                var(--obsidian);
+            color: var(--text-on-dark);
             position: relative;
             overflow: hidden;
+            border-top: 1px solid var(--border-dark);
         }
 
-        .contact:before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
-            opacity: 0.1;
-        }
-
-        .contact h2 {
-            color: white;
-        }
-
-        .contact h2:after {
-            background: var(--accent-light);
-        }
+        .contact h2 { color: var(--text-on-dark); }
+        .contact h3 { color: var(--text-on-dark); }
+        .contact .lead { color: var(--text-on-dark-muted); }
 
         .contact-container {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 60px;
-            align-items: center;
+            align-items: start;
             position: relative;
             z-index: 2;
         }
 
         .contact-info h3 {
-            color: white;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         .contact-info p {
-            color: rgba(255, 255, 255, 0.85);
+            color: var(--text-on-dark-muted);
+            line-height: 1.65;
         }
 
         .contact-details {
-            margin-top: 40px;
+            margin-top: 36px;
         }
 
         .contact-detail {
             display: flex;
             align-items: flex-start;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
+            padding: 16px 18px;
+            background: rgba(17, 24, 39, 0.55);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-sm);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .contact-detail:hover {
+            border-color: var(--gold);
+            transform: translateX(4px);
         }
 
         .contact-detail i {
-            font-size: 1.3rem;
-            margin-right: 15px;
-            color: var(--accent-light);
-            margin-top: 5px;
+            font-size: 1.1rem;
+            margin-right: 14px;
+            color: var(--gold);
+            margin-top: 3px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .contact-detail strong {
+            color: var(--text-on-dark);
+            font-family: 'Sora', 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .contact-detail p {
+            color: var(--text-on-dark-muted);
+            margin-bottom: 0;
+            font-size: 0.98rem;
+            line-height: 1.5;
         }
 
         .contact-form {
-            background: white;
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             padding: 40px;
-            border-radius: var(--border-radius);
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            border: 1px solid var(--border-dark-strong);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-card-dark);
         }
 
         .form-group {
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
         .form-group label {
             display: block;
             margin-bottom: 8px;
-            font-weight: 600;
-            color: var(--dark-color);
+            font-weight: 500;
+            font-family: 'Sora', 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: var(--text-on-dark);
+            letter-spacing: -0.01em;
         }
 
         .form-control {
             width: 100%;
-            padding: 16px 20px;
-            border: 1px solid #dde5e0;
-            border-radius: var(--border-radius);
-            font-size: 1rem;
+            padding: 14px 18px;
+            border: 1px solid var(--border-dark-strong);
+            border-radius: var(--radius-sm);
+            font-size: 0.98rem;
+            font-family: 'Inter', sans-serif;
             transition: var(--transition);
-            background: var(--light-color);
+            background: rgba(11, 17, 32, 0.6);
+            color: var(--text-on-dark);
+        }
+
+        .form-control::placeholder {
+            color: var(--text-on-dark-faint);
         }
 
         .form-control:focus {
             outline: none;
-            border-color: var(--accent-color);
-            box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.2);
-            background: white;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px var(--gold-glow);
+            background: rgba(11, 17, 32, 0.85);
         }
 
         textarea.form-control {
-            min-height: 150px;
+            min-height: 140px;
             resize: vertical;
+            font-family: 'Inter', sans-serif;
+        }
+
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23D4AF37' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 18px center;
+            padding-right: 44px;
+        }
+
+        select.form-control option {
+            background: var(--slate);
+            color: var(--text-on-dark);
         }
 
         .form-status {
-            padding: 15px;
-            border-radius: var(--border-radius);
-            margin-top: 20px;
+            padding: 14px;
+            border-radius: var(--radius-sm);
+            margin-top: 18px;
             display: none;
             text-align: center;
-            font-weight: 600;
+            font-weight: 500;
+            font-size: 0.95rem;
         }
 
         .form-status.success {
-            background-color: rgba(40, 167, 69, 0.1);
+            background-color: rgba(16, 185, 129, 0.1);
             color: var(--success-color);
             border: 1px solid var(--success-color);
             display: block;
         }
 
         .form-status.error {
-            background-color: rgba(220, 53, 69, 0.1);
+            background-color: rgba(239, 68, 68, 0.1);
             color: var(--danger-color);
             border: 1px solid var(--danger-color);
             display: block;
         }
 
         .form-status.sending {
-            background-color: rgba(13, 59, 42, 0.1);
-            color: var(--primary-color);
-            border: 1px solid var(--primary-color);
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            border: 1px solid var(--gold);
             display: block;
         }
 
-        /* Footer */
+        /* ===== Footer ===== */
         footer {
-            background-color: var(--dark-color);
-            color: white;
-            padding: 80px 0 30px;
+            background-color: #050810;
+            color: var(--text-on-dark);
+            padding: 90px 0 36px;
             position: relative;
+            border-top: 1px solid var(--border-dark);
         }
 
         footer:before {
@@ -1124,33 +1261,35 @@
             top: 0;
             left: 0;
             width: 100%;
-            height: 5px;
-            background: linear-gradient(90deg, var(--accent-color), var(--accent-light));
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
         }
 
         .footer-content {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 40px;
-            margin-bottom: 50px;
+            grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+            gap: 48px;
+            margin-bottom: 56px;
+        }
+
+        .footer-column .logo {
+            margin-bottom: 20px;
         }
 
         .footer-column h4 {
-            color: white;
-            font-size: 1.3rem;
-            margin-bottom: 25px;
+            color: var(--text-on-dark);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 22px;
+            font-family: 'Sora', 'Inter', sans-serif;
+            font-weight: 600;
             position: relative;
-            padding-bottom: 15px;
+            padding-bottom: 0;
         }
 
         .footer-column h4:after {
-            content: '';
-            position: absolute;
-            width: 40px;
-            height: 3px;
-            background: var(--accent-color);
-            bottom: 0;
-            left: 0;
+            display: none;
         }
 
         .footer-column ul {
@@ -1158,85 +1297,94 @@
         }
 
         .footer-column ul li {
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         .footer-column ul li a {
-            color: rgba(255, 255, 255, 0.7);
+            color: var(--text-on-dark-muted);
             text-decoration: none;
-            transition: var(--transition);
+            transition: var(--transition-fast);
             display: inline-flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
+            font-size: 0.95rem;
+        }
+
+        .footer-column ul li a i {
+            font-size: 0.7rem;
+            color: var(--gold-muted);
+            transition: var(--transition-fast);
         }
 
         .footer-column ul li a:hover {
-            color: var(--accent-light);
-            padding-left: 5px;
+            color: var(--gold);
+            padding-left: 4px;
+        }
+
+        .footer-column ul li a:hover i {
+            color: var(--gold);
         }
 
         .footer-column p {
-            color: rgba(255, 255, 255, 0.7);
+            color: var(--text-on-dark-muted);
+            font-size: 0.95rem;
+            line-height: 1.65;
+            margin-bottom: 0;
         }
 
         .social-icons {
             display: flex;
-            gap: 15px;
-            margin-top: 25px;
+            gap: 12px;
+            margin-top: 24px;
         }
 
         .social-icons a {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 45px;
-            height: 45px;
-            background: rgba(255, 255, 255, 0.08);
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-dark);
             border-radius: 50%;
-            color: white;
+            color: var(--text-on-dark-muted);
             text-decoration: none;
             transition: var(--transition);
-        }
-
-        .social-icons a:hover {
-            background: var(--accent-color);
-            color: var(--dark-color);
-            transform: translateY(-5px);
-        }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            padding-top: 30px;
-            text-align: center;
-            color: rgba(255, 255, 255, 0.6);
             font-size: 0.95rem;
         }
 
+        .social-icons a:hover {
+            background: rgba(212, 175, 55, 0.12);
+            border-color: var(--gold);
+            color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 28px;
+            text-align: center;
+            color: var(--text-on-dark-faint);
+            font-size: 0.88rem;
+        }
+
         .footer-bottom a {
-            color: var(--accent-light);
+            color: var(--text-on-dark-muted);
             text-decoration: none;
-            transition: var(--transition);
+            transition: var(--transition-fast);
         }
 
         .footer-bottom a:hover {
-            color: white;
+            color: var(--gold);
             text-decoration: underline;
         }
 
-        /* Responsive Design */
+        /* ===== Responsive ===== */
         @media (max-width: 1200px) {
-            .container {
-                max-width: 1000px;
-            }
-            
-            h1 {
-                font-size: 3rem;
-            }
-            
-            h2 {
-                font-size: 2.5rem;
-            }
-            
+            .container { max-width: 1000px; }
+            h1 { font-size: 3.4rem; }
+            h2 { font-size: 2.4rem; }
+            .hero h1 { font-size: 3.6rem; }
             .services-grid.fixed-layout,
             .benefits-grid.fixed-layout {
                 grid-template-columns: repeat(2, 1fr);
@@ -1244,55 +1392,38 @@
         }
 
         @media (max-width: 992px) {
-            .container {
-                max-width: 800px;
-            }
-            
-            h1 {
-                font-size: 2.5rem;
-            }
-            
-            h2 {
-                font-size: 2.2rem;
-            }
-            
+            .container { max-width: 800px; }
+            h1 { font-size: 2.8rem; }
+            h2 { font-size: 2.1rem; }
+            .hero h1 { font-size: 3rem; }
+            .hero p.lead { font-size: 1.2rem; }
+            section { padding: 100px 0; }
             .about-content,
             .contact-container {
                 grid-template-columns: 1fr;
                 gap: 50px;
             }
-            
             .footer-content {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 40px 30px;
             }
-            
-            .process-steps:before {
-                display: none;
-            }
-            
+            .process-steps:before { display: none; }
             .process-step {
                 flex: 0 0 50%;
                 margin-bottom: 40px;
             }
-            
             .step-number {
-                width: 80px;
-                height: 80px;
-                font-size: 1.6rem;
+                width: 76px;
+                height: 76px;
+                font-size: 1.5rem;
             }
-            
             .hero-btns {
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: stretch;
                 width: 100%;
-                max-width: 400px;
+                max-width: 360px;
             }
-            
-            .btn {
-                width: 100%;
-            }
-            
+            .btn { width: 100%; }
             .services-grid.fixed-layout,
             .benefits-grid.fixed-layout {
                 grid-template-columns: 1fr;
@@ -1300,125 +1431,92 @@
         }
 
         @media (max-width: 768px) {
-            .header-container {
-                padding: 15px 0;
-            }
-            
+            .container { padding: 0 22px; }
+            .header-container { padding: 14px 0; }
             nav {
                 position: fixed;
                 top: 0;
                 left: -100%;
                 width: 280px;
                 height: 100vh;
-                background: var(--light-color);
+                background: var(--obsidian);
+                border-right: 1px solid var(--border-dark-strong);
                 padding: 100px 30px 30px;
-                box-shadow: 10px 0 30px rgba(13, 59, 42, 0.1);
                 transition: var(--transition);
                 z-index: 999;
             }
-            
-            nav.active {
-                left: 0;
-            }
-            
+            nav.active { left: 0; }
             nav ul {
                 flex-direction: column;
                 gap: 0;
                 align-items: flex-start;
             }
-            
             nav ul li {
-                margin: 0 0 25px 0;
+                margin: 0 0 22px 0;
             }
-            
-            .mobile-menu-btn {
-                display: block;
-            }
-            
-            .hero {
-                padding: 150px 0 80px;
-            }
-            
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-            
-            .hero p.lead {
-                font-size: 1.2rem;
-            }
-            
-            .process-step {
-                flex: 0 0 100%;
-            }
-            
-            .about-stats {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
+            .mobile-menu-btn { display: block; }
+            .hero { padding: 160px 0 90px; }
+            .hero h1 { font-size: 2.4rem; }
+            .hero p.lead { font-size: 1.1rem; }
+            .process-step { flex: 0 0 100%; }
+            .about-stats { grid-template-columns: repeat(2, 1fr); }
             .services-grid,
-            .benefits-grid {
-                grid-template-columns: 1fr;
-            }
-            
+            .benefits-grid { grid-template-columns: 1fr; }
             .services-grid.fixed-layout,
-            .benefits-grid.fixed-layout {
-                grid-template-columns: 1fr;
-            }
-            
-            .language-selector {
-                display: none;
-            }
-            
+            .benefits-grid.fixed-layout { grid-template-columns: 1fr; }
+            .language-selector { display: none; }
             .mobile-language-selector {
                 display: block;
-                margin-top: 20px;
+                margin-top: 24px;
             }
+            .contact-form { padding: 30px 24px; }
+            .footer-content { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 576px) {
-            section {
-                padding: 70px 0;
-            }
-            
-            h1 {
-                font-size: 2.2rem;
-            }
-            
-            h2 {
-                font-size: 1.9rem;
-            }
-            
-            .container {
-                padding: 0 15px;
-            }
-            
+            section { padding: 70px 0; }
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.85rem; }
+            .container { padding: 0 18px; }
             .about-stats,
-            .footer-content {
-                grid-template-columns: 1fr;
-            }
-            
-            .contact-form {
-                padding: 30px 20px;
-            }
-            
-            .stat-number {
-                font-size: 2.2rem;
-            }
-            
+            .footer-content { grid-template-columns: 1fr; }
+            .stat-number { font-size: 2.2rem; }
             .service-card,
-            .benefit-card {
-                padding: 30px 20px;
-            }
-            
-            .hero-btns {
-                gap: 15px;
-            }
+            .benefit-card { padding: 32px 24px; }
+            .hero-btns { gap: 14px; }
+            .contact-detail { padding: 14px; }
         }
-        
+
         /* Mobile Language Selector */
         .mobile-language-selector {
             display: none;
-            margin-top: 30px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .mobile-language-selector .language-btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .mobile-language-selector .language-dropdown {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            margin-top: 8px;
+            box-shadow: none;
+            background: transparent;
+            border: none;
+        }
+
+        .mobile-language-selector .language-option {
+            padding: 10px 14px;
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-sm);
+            margin-bottom: 6px;
+            text-align: center;
         }
     </style>
 </head>
@@ -1428,13 +1526,13 @@
         <div class="container header-container">
 
              <div class="logo">
-                    <img src="images\andeda.png" alt="Andeda Logo">
+                    <img src="images/andeda.png" alt="Andeda Logo">
                 </div>
-            
+
             <button class="mobile-menu-btn" id="mobileMenuBtn">
                 <i class="fas fa-bars"></i>
             </button>
-            
+
             <nav id="mainNav">
                 <ul>
                     <li><a href="#home">Home</a></li>
@@ -1469,11 +1567,11 @@
         </div>
         <div class="container">
             <div class="hero-content">
-                <h1 data-translate="hero-title">Data-Driven Decisions with <span style="color: var(--accent-color);">Audit-Grade</span> Precision</h1>
-                <p class="lead" data-translate="hero-subtitle">ANDEDA combines advanced analytics, professional auditing expertise, and autonomous AI agents to help enterprises make intelligent, compliant decisions.</p>
+                <h1 data-translate="hero-title">Turning Global Data into <span class="accent">Decisive Growth.</span></h1>
+                <p class="lead" data-translate="hero-subtitle">Headquartered in Malabo, Equatorial Guinea, <strong>Andeda S.L.</strong> is an international technology and business consulting firm delivering Data Analytics, Artificial Intelligence, Software &amp; Web Development, Marketing, and Market Research for ambitious organizations worldwide.</p>
                 <div class="hero-btns">
                     <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> <span data-translate="hero-cta1">Request Consultation</span></a>
-                    <a href="#services" class="btn btn-secondary"><i class="fas fa-search"></i> <b data-translate="hero-cta2">Explore Our Services</b></a>
+                    <a href="#services" class="btn btn-secondary"><i class="fas fa-arrow-right"></i> <span data-translate="hero-cta2">Explore Our Services</span></a>
                 </div>
             </div>
         </div>
@@ -1484,36 +1582,36 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h2 data-translate="about-title">About Us</h2>
-                    <p data-translate="about-text1">ANDEDA is a high-trust analytical and consulting firm that helps corporations, financial institutions, and enterprises make data-driven, compliant, and intelligent decisions.</p>
-                    <p data-translate="about-text2">We combine advanced analytics with professional auditing expertise and autonomous AI agents to deliver enterprise-grade solutions for the most demanding business challenges.</p>
-                    <p data-translate="about-text3">Our unique value proposition lies in the intersection of data science, regulatory compliance, and cutting-edge AI technology.</p>
-                    
+                    <h2 data-translate="about-title">About Andeda S.L.</h2>
+                    <p data-translate="about-text1">Headquartered in Malabo, Equatorial Guinea, Andeda S.L. is an international technology and business consulting firm delivering Data Analytics, Artificial Intelligence, Software &amp; Web Development, Marketing, and Market Research for ambitious organizations worldwide.</p>
+                    <p data-translate="about-text2">We bring together senior strategists, data scientists, engineers, and market analysts to convert complex global data into decisive growth — measurable, defensible, and built to scale across markets.</p>
+                    <p data-translate="about-text3">From Equatorial Guinea to international markets, our work bridges rigorous analysis and practical execution so that every recommendation translates into commercial outcomes.</p>
+
                     <!-- More Details Button and Content -->
                     <button class="more-details-btn" id="aboutDetailsBtn">
                         <i class="fas fa-chevron-down"></i> <span data-translate="about-more-btn">More About Us</span>
                     </button>
-                    
+
                     <div class="details-content" id="aboutDetailsContent">
                         <h4 data-translate="about-mission-title">Our Mission</h4>
-                        <p data-translate="about-mission">To empower organizations with audit-grade data intelligence that drives compliance, mitigates risk, and uncovers transformative business opportunities.</p>
-                        
+                        <p data-translate="about-mission">To empower ambitious organizations with the data, intelligence, and engineering they need to turn global complexity into decisive, measurable growth.</p>
+
                         <h4 data-translate="about-values-title">Our Values</h4>
                         <ul>
-                            <li><strong data-translate="about-value1-title">Integrity:</strong> <span data-translate="about-value1-desc">We maintain the highest ethical standards in all our engagements</span></li>
-                            <li><strong data-translate="about-value2-title">Precision:</strong> <span data-translate="about-value2-desc">Audit-grade accuracy in every analysis and recommendation</span></li>
-                            <li><strong data-translate="about-value3-title">Innovation:</strong> <span data-translate="about-value3-desc">Leveraging cutting-edge AI and analytics technologies</span></li>
-                            <li><strong data-translate="about-value4-title">Collaboration:</strong> <span data-translate="about-value4-desc">Working as an extension of your team to achieve shared goals</span></li>
-                            <li><strong data-translate="about-value5-title">Confidentiality:</strong> <span data-translate="about-value5-desc">Absolute discretion with sensitive business information</span></li>
+                            <li><strong data-translate="about-value1-title">Integrity:</strong> <span data-translate="about-value1-desc">We hold the highest ethical standards in every engagement and every dataset.</span></li>
+                            <li><strong data-translate="about-value2-title">Precision:</strong> <span data-translate="about-value2-desc">Defensible analysis, transparent methodology, and audit-grade accuracy.</span></li>
+                            <li><strong data-translate="about-value3-title">Innovation:</strong> <span data-translate="about-value3-desc">Applied AI and modern engineering, deployed where they create real value.</span></li>
+                            <li><strong data-translate="about-value4-title">Partnership:</strong> <span data-translate="about-value4-desc">We operate as an extension of your team, not an external vendor.</span></li>
+                            <li><strong data-translate="about-value5-title">Confidentiality:</strong> <span data-translate="about-value5-desc">Absolute discretion with sensitive commercial and operational information.</span></li>
                         </ul>
-                        
+
                         <h4 data-translate="about-history-title">Our History</h4>
-                        <p data-translate="about-history">Founded in 2025 by a team of former Big Four auditors and data scientists, ANDEDA has grown to serve over 250 enterprise clients across multiple industries. Our unique blend of auditing rigor and data science innovation has positioned us as leaders in the emerging field of intelligent compliance analytics.</p>
-                        
-                        <h4 data-translate="about-certs-title">Certifications & Partnerships</h4>
-                        <p data-translate="about-certs">We hold certifications in ISO 27001 (Information Security), ISO 9001 (Quality Management), and maintain partnerships with leading technology providers including Microsoft, AWS, and Tableau.</p>
+                        <p data-translate="about-history">Founded and headquartered in Malabo, Equatorial Guinea, Andeda S.L. has grown into an international consulting partner for ambitious organizations across finance, energy, media, and enterprise sectors. Our blend of regional presence and global execution allows us to deliver insights that are both locally grounded and internationally benchmarked.</p>
+
+                        <h4 data-translate="about-certs-title">Technology & Partnerships</h4>
+                        <p data-translate="about-certs">We work with leading technology platforms — including Microsoft Azure, Amazon Web Services, Google Cloud, and modern open-source data and AI stacks — to deliver solutions that are secure, scalable, and built to integrate with the systems you already run.</p>
                     </div>
-                    
+
                     <div class="about-stats">
                         <div class="stat-item">
                             <span class="stat-number" id="stat1">0</span>
@@ -1530,7 +1628,7 @@
                     </div>
                 </div>
                 <div class="about-image">
-                    <img src="images/Andeda-dashboard.png" alt="ANDEDA Analytics Dashboard">
+                    <img src="images/Andeda-dashboard.png" alt="Andeda S.L. Analytics Dashboard">
                 </div>
             </div>
         </div>
@@ -1539,89 +1637,89 @@
     <!-- Services Section -->
     <section class="services" id="services">
         <div class="container">
-            <h2 data-translate="services-title">Our Core Services</h2>
-            
+            <h2 data-translate="services-title">Our Core Pillars</h2>
+
             <div class="services-grid fixed-layout">
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
-                    <h3 data-translate="service1-title">Data Analytics & Dashboards</h3>
-                    <p data-translate="service1-desc">Business intelligence, financial analysis, KPI dashboards, and predictive analytics solutions tailored to your enterprise needs.</p>
+                <div class="service-card is-data">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 data-translate="service1-title">Data Analytics</h3>
+                    <p data-translate="service1-desc">Actionable business intelligence and predictive modeling.</p>
                     <div class="service-tags">
                         <span class="service-tag" data-translate="service1-tag1">BI Dashboards</span>
-                        <span class="service-tag" data-translate="service1-tag2">Predictive Analytics</span>
+                        <span class="service-tag" data-translate="service1-tag2">Predictive Modeling</span>
                         <span class="service-tag" data-translate="service1-tag3">KPI Tracking</span>
                     </div>
                 </div>
-                
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
-                    <h3 data-translate="service2-title">Internal & External Auditing</h3>
-                    <p data-translate="service2-desc">AI-assisted internal audits, compliance & risk analysis, financial audit automation, and regulatory readiness services.</p>
+
+                <div class="service-card is-ai">
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h3 data-translate="service2-title">Artificial Intelligence</h3>
+                    <p data-translate="service2-desc">Practical AI automation and decision-support systems.</p>
                     <div class="service-tags">
-                        <span class="service-tag" data-translate="service2-tag1">Risk Analysis</span>
-                        <span class="service-tag" data-translate="service2-tag2">Compliance</span>
-                        <span class="service-tag" data-translate="service2-tag3">Audit Automation</span>
+                        <span class="service-tag" data-translate="service2-tag1">AI Automation</span>
+                        <span class="service-tag" data-translate="service2-tag2">Decision Support</span>
+                        <span class="service-tag" data-translate="service2-tag3">ML Models</span>
                     </div>
                 </div>
-                
+
                 <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-robot"></i></div>
-                    <h3 data-translate="service3-title">AI Agents & Machine Learning</h3>
-                    <p data-translate="service3-desc">Autonomous AI audit agents, financial monitoring bots, risk-detection models, and custom ML solutions for enterprise challenges.</p>
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3 data-translate="service3-title">Software &amp; Web Development</h3>
+                    <p data-translate="service3-desc">Scalable digital platforms and custom enterprise applications.</p>
                     <div class="service-tags">
-                        <span class="service-tag" data-translate="service3-tag1">AI Agents</span>
-                        <span class="service-tag" data-translate="service3-tag2">ML Models</span>
-                        <span class="service-tag" data-translate="service3-tag3">Automation</span>
+                        <span class="service-tag" data-translate="service3-tag1">Web Platforms</span>
+                        <span class="service-tag" data-translate="service3-tag2">Enterprise Apps</span>
+                        <span class="service-tag" data-translate="service3-tag3">APIs &amp; Integrations</span>
                     </div>
                 </div>
-                
+
                 <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
-                    <h3 data-translate="service4-title">Full-Stack Development</h3>
-                    <p data-translate="service4-desc">Enterprise websites, data platforms, client portals, and secure dashboards built with scalability and security in mind.</p>
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3 data-translate="service4-title">Business Consulting</h3>
+                    <p data-translate="service4-desc">Strategic advisory, operational optimization, and financial clarity.</p>
                     <div class="service-tags">
-                        <span class="service-tag" data-translate="service4-tag1">Web Platforms</span>
-                        <span class="service-tag" data-translate="service4-tag2">Data Systems</span>
-                        <span class="service-tag" data-translate="service4-tag3">Secure Portals</span>
+                        <span class="service-tag" data-translate="service4-tag1">Strategy</span>
+                        <span class="service-tag" data-translate="service4-tag2">Operations</span>
+                        <span class="service-tag" data-translate="service4-tag3">Financial Clarity</span>
                     </div>
                 </div>
-                
-                <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3 data-translate="service5-title">Cybersecurity & Data Protection</h3>
-                    <p data-translate="service5-desc">Comprehensive security audits, data protection strategies, compliance frameworks, and incident response planning.</p>
+
+                <div class="service-card is-data">
+                    <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3 data-translate="service5-title">Market Research</h3>
+                    <p data-translate="service5-desc">Granular competitive intelligence and regional market entry insights.</p>
                     <div class="service-tags">
-                        <span class="service-tag" data-translate="service5-tag1">Security Audits</span>
-                        <span class="service-tag" data-translate="service5-tag2">Data Protection</span>
-                        <span class="service-tag" data-translate="service5-tag3">Compliance</span>
+                        <span class="service-tag" data-translate="service5-tag1">Competitive Intel</span>
+                        <span class="service-tag" data-translate="service5-tag2">Market Entry</span>
+                        <span class="service-tag" data-translate="service5-tag3">Regional Insights</span>
                     </div>
                 </div>
-                
+
                 <div class="service-card">
-                    <div class="service-icon"><i class="fas fa-handshake"></i></div>
-                    <h3 data-translate="service6-title">Strategic Consulting</h3>
-                    <p data-translate="service6-desc">Digital transformation roadmaps, data strategy development, organizational change management, and innovation advisory.</p>
+                    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3 data-translate="service6-title">Marketing</h3>
+                    <p data-translate="service6-desc">Data-driven brand positioning and B2B growth execution.</p>
                     <div class="service-tags">
-                        <span class="service-tag" data-translate="service6-tag1">Digital Transformation</span>
-                        <span class="service-tag" data-translate="service6-tag2">Strategy</span>
-                        <span class="service-tag" data-translate="service6-tag3">Innovation</span>
+                        <span class="service-tag" data-translate="service6-tag1">Brand Positioning</span>
+                        <span class="service-tag" data-translate="service6-tag2">B2B Growth</span>
+                        <span class="service-tag" data-translate="service6-tag3">Campaigns</span>
                     </div>
                 </div>
             </div>
-            
+
             <!-- Marquee Section -->
             <div class="marquee-container">
                 <div class="marquee">
-                    <div class="marquee-item"><i class="fas fa-check-circle"></i> <span data-translate="marquee1">Audit-Grade Accuracy</span></div>
-                    <div class="marquee-item"><i class="fas fa-shield-alt"></i> <span data-translate="marquee2">Enterprise Security</span></div>
-                    <div class="marquee-item"><i class="fas fa-bolt"></i> <span data-translate="marquee3">Real-Time Analytics</span></div>
-                    <div class="marquee-item"><i class="fas fa-brain"></i> <span data-translate="marquee4">AI-Powered Insights</span></div>
-                    <div class="marquee-item"><i class="fas fa-lock"></i> <span data-translate="marquee5">Regulatory Compliance</span></div>
-                    <div class="marquee-item"><i class="fas fa-chart-line"></i> <span data-translate="marquee6">Predictive Modeling</span></div>
-                    <div class="marquee-item"><i class="fas fa-check-circle"></i> <span data-translate="marquee1">Audit-Grade Accuracy</span></div>
-                    <div class="marquee-item"><i class="fas fa-shield-alt"></i> <span data-translate="marquee2">Enterprise Security</span></div>
-                    <div class="marquee-item"><i class="fas fa-bolt"></i> <span data-translate="marquee3">Real-Time Analytics</span></div>
-                    <div class="marquee-item"><i class="fas fa-brain"></i> <span data-translate="marquee4">AI-Powered Insights</span></div>
+                    <div class="marquee-item"><i class="fas fa-globe"></i> <span data-translate="marquee1">Global Data Intelligence</span></div>
+                    <div class="marquee-item"><i class="fas fa-brain"></i> <span data-translate="marquee2">AI-Driven Decisions</span></div>
+                    <div class="marquee-item"><i class="fas fa-chess-knight"></i> <span data-translate="marquee3">Strategic Advisory</span></div>
+                    <div class="marquee-item"><i class="fas fa-chart-pie"></i> <span data-translate="marquee4">Market Entry Insights</span></div>
+                    <div class="marquee-item"><i class="fas fa-layer-group"></i> <span data-translate="marquee5">Scalable Engineering</span></div>
+                    <div class="marquee-item"><i class="fas fa-rocket"></i> <span data-translate="marquee6">B2B Growth Execution</span></div>
+                    <div class="marquee-item"><i class="fas fa-globe"></i> <span data-translate="marquee1">Global Data Intelligence</span></div>
+                    <div class="marquee-item"><i class="fas fa-brain"></i> <span data-translate="marquee2">AI-Driven Decisions</span></div>
+                    <div class="marquee-item"><i class="fas fa-chess-knight"></i> <span data-translate="marquee3">Strategic Advisory</span></div>
+                    <div class="marquee-item"><i class="fas fa-chart-pie"></i> <span data-translate="marquee4">Market Entry Insights</span></div>
                 </div>
             </div>
         </div>
@@ -1630,36 +1728,36 @@
     <!-- Process Section -->
     <section class="process" id="process">
         <div class="container">
-            <h2 data-translate="process-title">How ANDEDA Works</h2>
+            <h2 data-translate="process-title">How Andeda Works</h2>
             <div class="process-steps">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h3 class="step-title" data-translate="step1-title">Discovery & Analysis</h3>
-                    <p class="step-description" data-translate="step1-desc">We begin with a comprehensive analysis of your business needs, data landscape, and compliance requirements.</p>
+                    <h3 class="step-title" data-translate="step1-title">Discovery &amp; Analysis</h3>
+                    <p class="step-description" data-translate="step1-desc">We start with a comprehensive analysis of your business objectives, data landscape, and growth priorities.</p>
                 </div>
-                
+
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h3 class="step-title" data-translate="step2-title">Data & Risk Assessment</h3>
-                    <p class="step-description" data-translate="step2-desc">Our team performs a thorough data audit and risk assessment to identify opportunities and vulnerabilities.</p>
+                    <h3 class="step-title" data-translate="step2-title">Data &amp; Market Assessment</h3>
+                    <p class="step-description" data-translate="step2-desc">Our team performs a thorough data audit and market assessment to identify opportunities, risks, and entry points.</p>
                 </div>
-                
+
                 <div class="process-step">
                     <div class="step-number">3</div>
-                    <h3 class="step-title" data-translate="step3-title">AI & System Design</h3>
-                    <p class="step-description" data-translate="step3-desc">We design custom AI solutions and system architectures tailored to your specific operational requirements.</p>
+                    <h3 class="step-title" data-translate="step3-title">Strategy &amp; System Design</h3>
+                    <p class="step-description" data-translate="step3-desc">We design tailored strategies, AI solutions, and system architectures aligned to your operational realities.</p>
                 </div>
-                
+
                 <div class="process-step">
                     <div class="step-number">4</div>
                     <h3 class="step-title" data-translate="step4-title">Implementation</h3>
-                    <p class="step-description" data-translate="step4-desc">Seamless deployment of analytics platforms, AI agents, and audit systems with minimal disruption to your operations.</p>
+                    <p class="step-description" data-translate="step4-desc">Seamless deployment of analytics platforms, AI systems, and digital products with minimal operational disruption.</p>
                 </div>
-                
+
                 <div class="process-step">
                     <div class="step-number">5</div>
                     <h3 class="step-title" data-translate="step5-title">Continuous Optimization</h3>
-                    <p class="step-description" data-translate="step5-desc">Ongoing monitoring, optimization, and updates to ensure your systems remain effective and compliant.</p>
+                    <p class="step-description" data-translate="step5-desc">Ongoing monitoring, optimization, and refinement to ensure your systems keep delivering decisive growth.</p>
                 </div>
             </div>
         </div>
@@ -1668,38 +1766,38 @@
     <!-- Benefits Section -->
     <section class="benefits">
         <div class="container">
-            <h2 data-translate="benefits-title">Why Choose ANDEDA</h2>
+            <h2 data-translate="benefits-title">Why Choose Andeda</h2>
             <div class="benefits-grid fixed-layout">
                 <div class="benefit-card">
                     <div class="benefit-icon"><i class="fas fa-chart-line"></i></div>
-                    <h3 data-translate="benefit1-title">Data-Driven Decision Making</h3>
+                    <h3 data-translate="benefit1-title">Data-Driven Decisions</h3>
                     <p data-translate="benefit1-desc">Transform raw data into actionable insights that drive growth and operational efficiency.</p>
                 </div>
-                
+
                 <div class="benefit-card">
                     <div class="benefit-icon"><i class="fas fa-bullseye"></i></div>
-                    <h3 data-translate="benefit2-title">Audit-Grade Accuracy</h3>
-                    <p data-translate="benefit2-desc">Financial-grade precision in all analytics with full traceability and documentation.</p>
+                    <h3 data-translate="benefit2-title">Defensible Precision</h3>
+                    <p data-translate="benefit2-desc">Transparent methodology and audit-grade accuracy in every analysis and recommendation.</p>
                 </div>
-                
+
                 <div class="benefit-card">
-                    <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="benefit-icon"><i class="fas fa-shield-halved"></i></div>
                     <h3 data-translate="benefit3-title">Secure by Design</h3>
                     <p data-translate="benefit3-desc">Enterprise-grade security protocols embedded in every solution from the ground up.</p>
                 </div>
-                
+
                 <div class="benefit-card">
-                    <div class="benefit-icon"><i class="fas fa-robot"></i></div>
-                    <h3 data-translate="benefit4-title">AI-Powered Insights</h3>
-                    <p data-translate="benefit4-desc">Leverage autonomous AI agents for real-time monitoring and predictive analytics.</p>
+                    <div class="benefit-icon"><i class="fas fa-brain"></i></div>
+                    <h3 data-translate="benefit4-title">Applied AI</h3>
+                    <p data-translate="benefit4-desc">Practical AI automation and decision-support systems that create real, measurable value.</p>
                 </div>
-                
+
                 <div class="benefit-card">
-                    <div class="benefit-icon"><i class="fas fa-balance-scale"></i></div>
-                    <h3 data-translate="benefit5-title">Compliance Mindset</h3>
-                    <p data-translate="benefit5-desc">Built-in compliance with financial regulations and industry-specific standards.</p>
+                    <div class="benefit-icon"><i class="fas fa-globe"></i></div>
+                    <h3 data-translate="benefit5-title">Global &amp; Regional Reach</h3>
+                    <p data-translate="benefit5-desc">Headquartered in Malabo, delivering internationally benchmarked insights across markets.</p>
                 </div>
-                
+
                 <div class="benefit-card">
                     <div class="benefit-icon"><i class="fas fa-handshake"></i></div>
                     <h3 data-translate="benefit6-title">Partnership Approach</h3>
@@ -1716,26 +1814,26 @@
             <div class="industries-grid">
                 <div class="industry-item">
                     <div class="industry-icon"><i class="fas fa-university"></i></div>
-                    <h4 data-translate="industry1-title">Finance & Banking</h4>
-                    <p data-translate="industry1-desc">Risk analysis, regulatory compliance, fraud detection, audit trails, public service optimization</p>
+                    <h4 data-translate="industry1-title">Finance &amp; Banking</h4>
+                    <p data-translate="industry1-desc">Risk analysis, regulatory compliance, fraud detection, performance optimization.</p>
                 </div>
-                
+
                 <div class="industry-item">
                     <div class="industry-icon"><i class="fas fa-oil-can"></i></div>
-                    <h4 data-translate="industry2-title">Energy & Oil</h4>
-                    <p data-translate="industry2-desc">Operational analytics, compliance, predictive maintenance</p>
+                    <h4 data-translate="industry2-title">Energy &amp; Oil</h4>
+                    <p data-translate="industry2-desc">Operational analytics, compliance, and predictive maintenance.</p>
                 </div>
-                
+
                 <div class="industry-item">
                     <div class="industry-icon"><i class="fas fa-running"></i></div>
-                    <h4 data-translate="industry3-title">Sports & Media</h4>
-                    <p data-translate="industry3-desc">Performance analytics, fan engagement, revenue optimization</p>
+                    <h4 data-translate="industry3-title">Sports &amp; Media</h4>
+                    <p data-translate="industry3-desc">Performance analytics, fan engagement, and revenue optimization.</p>
                 </div>
-                
+
                 <div class="industry-item">
                     <div class="industry-icon"><i class="fas fa-building"></i></div>
-                    <h4 data-translate="industry4-title">Enterprises & Corporations</h4>
-                    <p data-translate="industry4-desc">Business intelligence, process automation, strategic insights</p>
+                    <h4 data-translate="industry4-title">Enterprises &amp; Corporations</h4>
+                    <p data-translate="industry4-desc">Business intelligence, process automation, and strategic insights.</p>
                 </div>
             </div>
         </div>
@@ -1748,8 +1846,8 @@
             <div class="contact-container">
                 <div class="contact-info">
                     <h3 data-translate="contact-subtitle">Get in Touch</h3>
-                    <p data-translate="contact-description">Ready to transform your enterprise with data-driven intelligence? Contact our team for a confidential consultation.</p>
-                    
+                    <p data-translate="contact-description">Ready to turn global data into decisive growth? Contact our team for a confidential consultation.</p>
+
                     <div class="contact-details">
                         <div class="contact-detail">
                             <i class="fas fa-map-marker-alt"></i>
@@ -1758,7 +1856,7 @@
                                 <p>Banapa, Malabo, Equatorial Guinea</p>
                             </div>
                         </div>
-                        
+
                         <div class="contact-detail">
                             <i class="fas fa-phone"></i>
                             <div>
@@ -1766,7 +1864,7 @@
                                 <p>+240 (222) 108 272</p>
                             </div>
                         </div>
-                        
+
                         <div class="contact-detail">
                             <i class="fas fa-envelope"></i>
                             <div>
@@ -1776,47 +1874,47 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="contact-form">
                     <form id="consultationForm" action="https://formspree.io/f/mlggrvaq" method="POST">
                         <div class="form-group">
                             <label for="name" data-translate="form-name-label">Full Name *</label>
                             <input type="text" id="name" name="name" class="form-control" required placeholder="John Smith">
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="email" data-translate="form-email-label">Email Address *</label>
                             <input type="email" id="email" name="email" class="form-control" required placeholder="john@company.com">
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="company" data-translate="form-company-label">Company *</label>
                             <input type="text" id="company" name="company" class="form-control" required placeholder="Your Company Name">
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="service" data-translate="form-service-label">Service Interest</label>
                             <select id="service" name="service" class="form-control">
                                 <option value="" data-translate="form-service-default">Select a service</option>
-                                <option value="analytics" data-translate="service-option1">Data Analytics & Dashboards</option>
-                                <option value="auditing" data-translate="service-option2">Internal & External Auditing</option>
-                                <option value="ai" data-translate="service-option3">AI Agents & Machine Learning</option>
-                                <option value="development" data-translate="service-option4">Full-Stack Development</option>
-                                <option value="security" data-translate="service-option5">Cybersecurity & Data Protection</option>
-                                <option value="consulting" data-translate="service-option6">Strategic Consulting</option>
+                                <option value="analytics" data-translate="service-option1">Data Analytics</option>
+                                <option value="ai" data-translate="service-option2">Artificial Intelligence</option>
+                                <option value="development" data-translate="service-option3">Software &amp; Web Development</option>
+                                <option value="consulting" data-translate="service-option4">Business Consulting</option>
+                                <option value="research" data-translate="service-option5">Market Research</option>
+                                <option value="marketing" data-translate="service-option6">Marketing</option>
                             </select>
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="message" data-translate="form-message-label">How can we help? *</label>
-                            <textarea id="message" name="message" class="form-control" required data-translate="form-message-placeholder" placeholder="Tell us about your data, auditing, or AI needs..."></textarea>
+                            <textarea id="message" name="message" class="form-control" required data-translate="form-message-placeholder" placeholder="Tell us about your data, AI, or growth objectives..."></textarea>
                         </div>
-                        
-                        <input type="hidden" name="_subject" value="New Consultation Request from ANDEDA Website">
+
+                        <input type="hidden" name="_subject" value="New Consultation Request from Andeda S.L. Website">
                         <input type="hidden" name="_language" value="en">
-                        
+
                         <button type="submit" class="btn btn-accent"><i class="fas fa-paper-plane"></i> <span data-translate="form-submit-btn">Submit Request</span></button>
-                        
+
                         <div class="form-status" id="formStatus"></div>
                     </form>
                 </div>
@@ -1832,49 +1930,49 @@
                     <div class="logo">
                         <img src="images/andeda.png" alt="Andeda Logo">
                     </div>
-                    <p data-translate="footer-description">A high-trust analytical and consulting firm that helps enterprises make data-driven, compliant, and intelligent decisions.</p>
+                    <p data-translate="footer-description">An international technology and business consulting firm headquartered in Malabo, Equatorial Guinea — turning global data into decisive growth.</p>
                     <div class="social-icons">
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                
+
                 <div class="footer-column">
                     <h4 data-translate="footer-services-title">Services</h4>
                     <ul>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service1">Data Analytics & Dashboards</span></a></li>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service2">Internal & External Auditing</span></a></li>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service3">AI Agents & Machine Learning</span></a></li>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service4">Full-Stack Development</span></a></li>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service5">Cybersecurity & Data Protection</span></a></li>
-                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service6">Strategic Consulting</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service1">Data Analytics</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service2">Artificial Intelligence</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service3">Software &amp; Web Development</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service4">Business Consulting</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service5">Market Research</span></a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> <span data-translate="footer-service6">Marketing</span></a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-column">
                     <h4 data-translate="footer-industries-title">Industries</h4>
                     <ul>
-                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry1">Finance & Banking</span></a></li>
-                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry2">Energy & Oil</span></a></li>
-                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry3">Sports & Media</span></a></li>
+                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry1">Finance &amp; Banking</span></a></li>
+                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry2">Energy &amp; Oil</span></a></li>
+                        <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry3">Sports &amp; Media</span></a></li>
                         <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry4">Government</span></a></li>
                         <li><a href="#industries"><i class="fas fa-chevron-right"></i> <span data-translate="footer-industry5">Enterprises</span></a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-column">
                     <h4 data-translate="footer-contact-title">Contact</h4>
                     <ul>
                         <li><a href="#contact"><i class="fas fa-map-marker-alt"></i> <span data-translate="footer-address">Banapa, Malabo, Equatorial Guinea</span></a></li>
-                        <li><a href="tel:++240222108272"><i class="fas fa-phone"></i> +240 (222) 108 272</a></li>
+                        <li><a href="tel:+240222108272"><i class="fas fa-phone"></i> +240 (222) 108 272</a></li>
                         <li><a href="mailto:andeda1@outlook.com"><i class="fas fa-envelope"></i> andeda1@outlook.com</a></li>
                         <li><a href="#contact"><i class="fas fa-clock"></i> <span data-translate="footer-hours">Mon-Fri: 9:00 AM - 5:00 PM</span></a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <!-- Mobile Language Selector -->
             <div class="mobile-language-selector" id="mobileLanguageSelector">
                 <div class="language-selector">
@@ -1888,15 +1986,15 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p>&copy; 2025 ANDEDA Analytics. <span data-translate="footer-rights">All rights reserved.</span> | <a href="#" data-translate="footer-privacy">Privacy Policy</a> | <a href="#" data-translate="footer-terms">Terms of Service</a> | <a href="#" data-translate="footer-compliance">Compliance</a></p>
+                <p>&copy; 2025 Andeda S.L. <span data-translate="footer-rights">All rights reserved.</span> | <a href="#" data-translate="footer-privacy">Privacy Policy</a> | <a href="#" data-translate="footer-terms">Terms of Service</a> | <a href="#" data-translate="footer-compliance">Compliance</a></p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Translation data
+        // Translation data — executive copy for Andeda S.L. (EN / ES / FR)
         const translations = {
             en: {
                 // Navigation
@@ -1905,122 +2003,122 @@
                 "nav-services": "Services",
                 "nav-process": "Process",
                 "nav-contact": "Contact",
-                
+
                 // Hero Section
-                "hero-title": "Data-Driven Decisions with <span style='color: var(--accent-color);'>Audit-Grade</span> Precision",
-                "hero-subtitle": "ANDEDA combines advanced analytics, professional auditing expertise, and autonomous AI agents to help enterprises make intelligent, compliant decisions.",
+                "hero-title": "Turning Global Data into <span class='accent'>Decisive Growth.</span>",
+                "hero-subtitle": "Headquartered in Malabo, Equatorial Guinea, <strong>Andeda S.L.</strong> is an international technology and business consulting firm delivering Data Analytics, Artificial Intelligence, Software & Web Development, Marketing, and Market Research for ambitious organizations worldwide.",
                 "hero-cta1": "Request Consultation",
                 "hero-cta2": "Explore Our Services",
-                
+
                 // About Section
-                "about-title": "About Us",
-                "about-text1": "ANDEDA is a high-trust analytical and consulting firm that helps corporations, financial institutions, and enterprises make data-driven, compliant, and intelligent decisions.",
-                "about-text2": "We combine advanced analytics with professional auditing expertise and autonomous AI agents to deliver enterprise-grade solutions for the most demanding business challenges.",
-                "about-text3": "Our unique value proposition lies in the intersection of data science, regulatory compliance, and cutting-edge AI technology.",
+                "about-title": "About Andeda S.L.",
+                "about-text1": "Headquartered in Malabo, Equatorial Guinea, Andeda S.L. is an international technology and business consulting firm delivering Data Analytics, Artificial Intelligence, Software & Web Development, Marketing, and Market Research for ambitious organizations worldwide.",
+                "about-text2": "We bring together senior strategists, data scientists, engineers, and market analysts to convert complex global data into decisive growth — measurable, defensible, and built to scale across markets.",
+                "about-text3": "From Equatorial Guinea to international markets, our work bridges rigorous analysis and practical execution so that every recommendation translates into commercial outcomes.",
                 "about-more-btn": "More About Us",
                 "about-mission-title": "Our Mission",
-                "about-mission": "To empower organizations with audit-grade data intelligence that drives compliance, mitigates risk, and uncovers transformative business opportunities.",
+                "about-mission": "To empower ambitious organizations with the data, intelligence, and engineering they need to turn global complexity into decisive, measurable growth.",
                 "about-values-title": "Our Values",
                 "about-value1-title": "Integrity:",
-                "about-value1-desc": "We maintain the highest ethical standards in all our engagements",
+                "about-value1-desc": "We hold the highest ethical standards in every engagement and every dataset.",
                 "about-value2-title": "Precision:",
-                "about-value2-desc": "Audit-grade accuracy in every analysis and recommendation",
+                "about-value2-desc": "Defensible analysis, transparent methodology, and audit-grade accuracy.",
                 "about-value3-title": "Innovation:",
-                "about-value3-desc": "Leveraging cutting-edge AI and analytics technologies",
-                "about-value4-title": "Collaboration:",
-                "about-value4-desc": "Working as an extension of your team to achieve shared goals",
+                "about-value3-desc": "Applied AI and modern engineering, deployed where they create real value.",
+                "about-value4-title": "Partnership:",
+                "about-value4-desc": "We operate as an extension of your team, not an external vendor.",
                 "about-value5-title": "Confidentiality:",
-                "about-value5-desc": "Absolute discretion with sensitive business information",
+                "about-value5-desc": "Absolute discretion with sensitive commercial and operational information.",
                 "about-history-title": "Our History",
-                "about-history": "Founded in 2025 by a team of former Big Four auditors and data scientists, ANDEDA has grown to serve over 250 enterprise clients across multiple industries. Our unique blend of auditing rigor and data science innovation has positioned us as leaders in the emerging field of intelligent compliance analytics.",
-                "about-certs-title": "Certifications & Partnerships",
-                "about-certs": "We hold certifications in ISO 27001 (Information Security), ISO 9001 (Quality Management), and maintain partnerships with leading technology providers including Microsoft, AWS, and Tableau.",
+                "about-history": "Founded and headquartered in Malabo, Equatorial Guinea, Andeda S.L. has grown into an international consulting partner for ambitious organizations across finance, energy, media, and enterprise sectors. Our blend of regional presence and global execution allows us to deliver insights that are both locally grounded and internationally benchmarked.",
+                "about-certs-title": "Technology & Partnerships",
+                "about-certs": "We work with leading technology platforms — including Microsoft Azure, Amazon Web Services, Google Cloud, and modern open-source data and AI stacks — to deliver solutions that are secure, scalable, and built to integrate with the systems you already run.",
                 "stat1-label": "Enterprise Clients",
                 "stat2-label": "Projects Completed",
                 "stat3-label": "AI Models Deployed",
-                
-                // Services Section
-                "services-title": "Our Core Services",
-                "service1-title": "Data Analytics & Dashboards",
-                "service1-desc": "Business intelligence, financial analysis, KPI dashboards, and predictive analytics solutions tailored to your enterprise needs.",
+
+                // Services Section — Core Pillars
+                "services-title": "Our Core Pillars",
+                "service1-title": "Data Analytics",
+                "service1-desc": "Actionable business intelligence and predictive modeling.",
                 "service1-tag1": "BI Dashboards",
-                "service1-tag2": "Predictive Analytics",
+                "service1-tag2": "Predictive Modeling",
                 "service1-tag3": "KPI Tracking",
-                "service2-title": "Internal & External Auditing",
-                "service2-desc": "AI-assisted internal audits, compliance & risk analysis, financial audit automation, and regulatory readiness services.",
-                "service2-tag1": "Risk Analysis",
-                "service2-tag2": "Compliance",
-                "service2-tag3": "Audit Automation",
-                "service3-title": "AI Agents & Machine Learning",
-                "service3-desc": "Autonomous AI audit agents, financial monitoring bots, risk-detection models, and custom ML solutions for enterprise challenges.",
-                "service3-tag1": "AI Agents",
-                "service3-tag2": "ML Models",
-                "service3-tag3": "Automation",
-                "service4-title": "Full-Stack Development",
-                "service4-desc": "Enterprise websites, data platforms, client portals, and secure dashboards built with scalability and security in mind.",
-                "service4-tag1": "Web Platforms",
-                "service4-tag2": "Data Systems",
-                "service4-tag3": "Secure Portals",
-                "service5-title": "Cybersecurity & Data Protection",
-                "service5-desc": "Comprehensive security audits, data protection strategies, compliance frameworks, and incident response planning.",
-                "service5-tag1": "Security Audits",
-                "service5-tag2": "Data Protection",
-                "service5-tag3": "Compliance",
-                "service6-title": "Strategic Consulting",
-                "service6-desc": "Digital transformation roadmaps, data strategy development, organizational change management, and innovation advisory.",
-                "service6-tag1": "Digital Transformation",
-                "service6-tag2": "Strategy",
-                "service6-tag3": "Innovation",
-                "marquee1": "Audit-Grade Accuracy",
-                "marquee2": "Enterprise Security",
-                "marquee3": "Real-Time Analytics",
-                "marquee4": "AI-Powered Insights",
-                "marquee5": "Regulatory Compliance",
-                "marquee6": "Predictive Modeling",
-                
+                "service2-title": "Artificial Intelligence",
+                "service2-desc": "Practical AI automation and decision-support systems.",
+                "service2-tag1": "AI Automation",
+                "service2-tag2": "Decision Support",
+                "service2-tag3": "ML Models",
+                "service3-title": "Software & Web Development",
+                "service3-desc": "Scalable digital platforms and custom enterprise applications.",
+                "service3-tag1": "Web Platforms",
+                "service3-tag2": "Enterprise Apps",
+                "service3-tag3": "APIs & Integrations",
+                "service4-title": "Business Consulting",
+                "service4-desc": "Strategic advisory, operational optimization, and financial clarity.",
+                "service4-tag1": "Strategy",
+                "service4-tag2": "Operations",
+                "service4-tag3": "Financial Clarity",
+                "service5-title": "Market Research",
+                "service5-desc": "Granular competitive intelligence and regional market entry insights.",
+                "service5-tag1": "Competitive Intel",
+                "service5-tag2": "Market Entry",
+                "service5-tag3": "Regional Insights",
+                "service6-title": "Marketing",
+                "service6-desc": "Data-driven brand positioning and B2B growth execution.",
+                "service6-tag1": "Brand Positioning",
+                "service6-tag2": "B2B Growth",
+                "service6-tag3": "Campaigns",
+                "marquee1": "Global Data Intelligence",
+                "marquee2": "AI-Driven Decisions",
+                "marquee3": "Strategic Advisory",
+                "marquee4": "Market Entry Insights",
+                "marquee5": "Scalable Engineering",
+                "marquee6": "B2B Growth Execution",
+
                 // Process Section
-                "process-title": "How ANDEDA Works",
+                "process-title": "How Andeda Works",
                 "step1-title": "Discovery & Analysis",
-                "step1-desc": "We begin with a comprehensive analysis of your business needs, data landscape, and compliance requirements.",
-                "step2-title": "Data & Risk Assessment",
-                "step2-desc": "Our team performs a thorough data audit and risk assessment to identify opportunities and vulnerabilities.",
-                "step3-title": "AI & System Design",
-                "step3-desc": "We design custom AI solutions and system architectures tailored to your specific operational requirements.",
+                "step1-desc": "We start with a comprehensive analysis of your business objectives, data landscape, and growth priorities.",
+                "step2-title": "Data & Market Assessment",
+                "step2-desc": "Our team performs a thorough data audit and market assessment to identify opportunities, risks, and entry points.",
+                "step3-title": "Strategy & System Design",
+                "step3-desc": "We design tailored strategies, AI solutions, and system architectures aligned to your operational realities.",
                 "step4-title": "Implementation",
-                "step4-desc": "Seamless deployment of analytics platforms, AI agents, and audit systems with minimal disruption to your operations.",
+                "step4-desc": "Seamless deployment of analytics platforms, AI systems, and digital products with minimal operational disruption.",
                 "step5-title": "Continuous Optimization",
-                "step5-desc": "Ongoing monitoring, optimization, and updates to ensure your systems remain effective and compliant.",
-                
+                "step5-desc": "Ongoing monitoring, optimization, and refinement to ensure your systems keep delivering decisive growth.",
+
                 // Benefits Section
-                "benefits-title": "Why Choose ANDEDA",
-                "benefit1-title": "Data-Driven Decision Making",
+                "benefits-title": "Why Choose Andeda",
+                "benefit1-title": "Data-Driven Decisions",
                 "benefit1-desc": "Transform raw data into actionable insights that drive growth and operational efficiency.",
-                "benefit2-title": "Audit-Grade Accuracy",
-                "benefit2-desc": "Financial-grade precision in all analytics with full traceability and documentation.",
+                "benefit2-title": "Defensible Precision",
+                "benefit2-desc": "Transparent methodology and audit-grade accuracy in every analysis and recommendation.",
                 "benefit3-title": "Secure by Design",
                 "benefit3-desc": "Enterprise-grade security protocols embedded in every solution from the ground up.",
-                "benefit4-title": "AI-Powered Insights",
-                "benefit4-desc": "Leverage autonomous AI agents for real-time monitoring and predictive analytics.",
-                "benefit5-title": "Compliance Mindset",
-                "benefit5-desc": "Built-in compliance with financial regulations and industry-specific standards.",
+                "benefit4-title": "Applied AI",
+                "benefit4-desc": "Practical AI automation and decision-support systems that create real, measurable value.",
+                "benefit5-title": "Global & Regional Reach",
+                "benefit5-desc": "Headquartered in Malabo, delivering internationally benchmarked insights across markets.",
                 "benefit6-title": "Partnership Approach",
                 "benefit6-desc": "We work as an extension of your team, ensuring long-term success and continuous value delivery.",
-                
+
                 // Industries Section
                 "industries-title": "Industries We Serve",
                 "industry1-title": "Finance & Banking",
-                "industry1-desc": "Risk analysis, regulatory compliance, fraud detection, audit trails, public service optimization",
+                "industry1-desc": "Risk analysis, regulatory compliance, fraud detection, performance optimization.",
                 "industry2-title": "Energy & Oil",
-                "industry2-desc": "Operational analytics, compliance, predictive maintenance",
+                "industry2-desc": "Operational analytics, compliance, and predictive maintenance.",
                 "industry3-title": "Sports & Media",
-                "industry3-desc": "Performance analytics, fan engagement, revenue optimization",
+                "industry3-desc": "Performance analytics, fan engagement, and revenue optimization.",
                 "industry4-title": "Enterprises & Corporations",
-                "industry4-desc": "Business intelligence, process automation, strategic insights",
-                
+                "industry4-desc": "Business intelligence, process automation, and strategic insights.",
+
                 // Contact Section
                 "contact-title": "Request a Consultation",
                 "contact-subtitle": "Get in Touch",
-                "contact-description": "Ready to transform your enterprise with data-driven intelligence? Contact our team for a confidential consultation.",
+                "contact-description": "Ready to turn global data into decisive growth? Contact our team for a confidential consultation.",
                 "contact-address-label": "Corporate Headquarters",
                 "contact-phone-label": "Phone",
                 "contact-email-label": "Email",
@@ -2029,25 +2127,25 @@
                 "form-company-label": "Company *",
                 "form-service-label": "Service Interest",
                 "form-service-default": "Select a service",
-                "service-option1": "Data Analytics & Dashboards",
-                "service-option2": "Internal & External Auditing",
-                "service-option3": "AI Agents & Machine Learning",
-                "service-option4": "Full-Stack Development",
-                "service-option5": "Cybersecurity & Data Protection",
-                "service-option6": "Strategic Consulting",
+                "service-option1": "Data Analytics",
+                "service-option2": "Artificial Intelligence",
+                "service-option3": "Software & Web Development",
+                "service-option4": "Business Consulting",
+                "service-option5": "Market Research",
+                "service-option6": "Marketing",
                 "form-message-label": "How can we help? *",
-                "form-message-placeholder": "Tell us about your data, auditing, or AI needs...",
+                "form-message-placeholder": "Tell us about your data, AI, or growth objectives...",
                 "form-submit-btn": "Submit Request",
-                
+
                 // Footer Section
-                "footer-description": "A high-trust analytical and consulting firm that helps enterprises make data-driven, compliant, and intelligent decisions.",
+                "footer-description": "An international technology and business consulting firm headquartered in Malabo, Equatorial Guinea — turning global data into decisive growth.",
                 "footer-services-title": "Services",
-                "footer-service1": "Data Analytics & Dashboards",
-                "footer-service2": "Internal & External Auditing",
-                "footer-service3": "AI Agents & Machine Learning",
-                "footer-service4": "Full-Stack Development",
-                "footer-service5": "Cybersecurity & Data Protection",
-                "footer-service6": "Strategic Consulting",
+                "footer-service1": "Data Analytics",
+                "footer-service2": "Artificial Intelligence",
+                "footer-service3": "Software & Web Development",
+                "footer-service4": "Business Consulting",
+                "footer-service5": "Market Research",
+                "footer-service6": "Marketing",
                 "footer-industries-title": "Industries",
                 "footer-industry1": "Finance & Banking",
                 "footer-industry2": "Energy & Oil",
@@ -2069,122 +2167,122 @@
                 "nav-services": "Servicios",
                 "nav-process": "Proceso",
                 "nav-contact": "Contacto",
-                
+
                 // Hero Section
-                "hero-title": "Decisiones Basadas en Datos con Precisión <span style='color: var(--accent-color);'>de Grado de Auditoría</span>",
-                "hero-subtitle": "ANDEDA combina análisis avanzados, experiencia profesional en auditoría y agentes de IA autónomos para ayudar a las empresas a tomar decisiones inteligentes y conformes.",
+                "hero-title": "Convertimos Datos Globales en <span class='accent'>Crecimiento Decisivo.</span>",
+                "hero-subtitle": "Con sede en Malabo, Guinea Ecuatorial, <strong>Andeda S.L.</strong> es una firma internacional de consultoría tecnológica y empresarial que ofrece Análisis de Datos, Inteligencia Artificial, Desarrollo de Software y Web, Marketing e Investigación de Mercado para organizaciones ambiciosas en todo el mundo.",
                 "hero-cta1": "Solicitar Consulta",
                 "hero-cta2": "Explorar Nuestros Servicios",
-                
+
                 // About Section
-                "about-title": "Sobre Nosotros",
-                "about-text1": "ANDEDA es una empresa analítica y de consultoría de alta confianza que ayuda a corporaciones, instituciones financieras y empresas a tomar decisiones basadas en datos, conformes e inteligentes.",
-                "about-text2": "Combinamos análisis avanzados con experiencia profesional en auditoría y agentes de IA autónomos para ofrecer soluciones de nivel empresarial para los desafíos comerciales más exigentes.",
-                "about-text3": "Nuestra propuesta de valor única se encuentra en la intersección de la ciencia de datos, el cumplimiento regulatorio y la tecnología de IA de vanguardia.",
+                "about-title": "Acerca de Andeda S.L.",
+                "about-text1": "Con sede en Malabo, Guinea Ecuatorial, Andeda S.L. es una firma internacional de consultoría tecnológica y empresarial que ofrece Análisis de Datos, Inteligencia Artificial, Desarrollo de Software y Web, Marketing e Investigación de Mercado para organizaciones ambiciosas en todo el mundo.",
+                "about-text2": "Reunimos a estrategas senior, científicos de datos, ingenieros y analistas de mercado para convertir datos globales complejos en crecimiento decisivo — medible, defendible y escalable entre mercados.",
+                "about-text3": "Desde Guinea Ecuatorial hacia mercados internacionales, nuestro trabajo une el análisis riguroso con la ejecución práctica para que cada recomendación se traduzca en resultados comerciales.",
                 "about-more-btn": "Más Sobre Nosotros",
                 "about-mission-title": "Nuestra Misión",
-                "about-mission": "Empoderar a las organizaciones con inteligencia de datos de grado de auditoría que impulse el cumplimiento, mitigue el riesgo y descubra oportunidades comerciales transformadoras.",
+                "about-mission": "Capacitar a organizaciones ambiciosas con los datos, la inteligencia y la ingeniería necesarios para convertir la complejidad global en crecimiento decisivo y medible.",
                 "about-values-title": "Nuestros Valores",
                 "about-value1-title": "Integridad:",
-                "about-value1-desc": "Mantenemos los más altos estándares éticos en todos nuestros compromisos",
+                "about-value1-desc": "Mantenemos los más altos estándares éticos en cada compromiso y en cada conjunto de datos.",
                 "about-value2-title": "Precisión:",
-                "about-value2-desc": "Precisión de grado de auditoría en cada análisis y recomendación",
+                "about-value2-desc": "Análisis defendible, metodología transparente y precisión de nivel auditoría.",
                 "about-value3-title": "Innovación:",
-                "about-value3-desc": "Aprovechando tecnologías de vanguardia de IA y análisis",
-                "about-value4-title": "Colaboración:",
-                "about-value4-desc": "Trabajando como una extensión de su equipo para lograr objetivos compartidos",
+                "about-value3-desc": "IA aplicada e ingeniería moderna, desplegadas donde generan valor real.",
+                "about-value4-title": "Partnership:",
+                "about-value4-desc": "Operamos como una extensión de su equipo, no como un proveedor externo.",
                 "about-value5-title": "Confidencialidad:",
-                "about-value5-desc": "Discreción absoluta con información comercial sensible",
+                "about-value5-desc": "Discreción absoluta con información comercial y operativa sensible.",
                 "about-history-title": "Nuestra Historia",
-                "about-history": "Fundada en 2025 por un equipo de ex auditores de las Cuatro Grandes y científicos de datos, ANDEDA ha crecido para atender a más de 250 clientes empresariales en múltiples industrias. Nuestra combinación única de rigor de auditoría e innovación en ciencia de datos nos ha posicionado como líderes en el campo emergente de análisis de cumplimiento inteligente.",
-                "about-certs-title": "Certificaciones y Asociaciones",
-                "about-certs": "Contamos con certificaciones en ISO 27001 (Seguridad de la Información), ISO 9001 (Gestión de Calidad) y mantenemos asociaciones con proveedores de tecnología líderes como Microsoft, AWS y Tableau.",
+                "about-history": "Fundada y con sede en Malabo, Guinea Ecuatorial, Andeda S.L. se ha convertido en un socio de consultoría internacional para organizaciones ambiciosas en los sectores financiero, energético, mediático y empresarial. Nuestra combinación de presencia regional y ejecución global nos permite entregar insights tanto arraigados localmente como comparables internacionalmente.",
+                "about-certs-title": "Tecnología y Alianzas",
+                "about-certs": "Trabajamos con plataformas tecnológicas líderes — incluidas Microsoft Azure, Amazon Web Services, Google Cloud y stacks modernos de datos e IA de código abierto — para entregar soluciones seguras, escalables y preparadas para integrarse con los sistemas que ya opera.",
                 "stat1-label": "Clientes Empresariales",
                 "stat2-label": "Proyectos Completados",
                 "stat3-label": "Modelos de IA Desplegados",
-                
+
                 // Services Section
-                "services-title": "Nuestros Servicios Principales",
-                "service1-title": "Análisis de Datos y Paneles",
-                "service1-desc": "Inteligencia empresarial, análisis financiero, paneles de KPI y soluciones de análisis predictivo adaptadas a las necesidades de su empresa.",
+                "services-title": "Nuestros Pilares Clave",
+                "service1-title": "Análisis de Datos",
+                "service1-desc": "Inteligencia empresarial accionable y modelado predictivo.",
                 "service1-tag1": "Paneles BI",
-                "service1-tag2": "Análisis Predictivo",
+                "service1-tag2": "Modelado Predictivo",
                 "service1-tag3": "Seguimiento KPI",
-                "service2-title": "Auditoría Interna y Externa",
-                "service2-desc": "Auditorías internas asistidas por IA, análisis de cumplimiento y riesgo, automatización de auditorías financieras y servicios de preparación regulatoria.",
-                "service2-tag1": "Análisis de Riesgo",
-                "service2-tag2": "Cumplimiento",
-                "service2-tag3": "Automatización de Auditoría",
-                "service3-title": "Agentes de IA y Aprendizaje Automático",
-                "service3-desc": "Agentes de auditoría de IA autónomos, bots de monitoreo financiero, modelos de detección de riesgos y soluciones personalizadas de ML para desafíos empresariales.",
-                "service3-tag1": "Agentes de IA",
-                "service3-tag2": "Modelos ML",
-                "service3-tag3": "Automatización",
-                "service4-title": "Desarrollo Full-Stack",
-                "service4-desc": "Sitios web empresariales, plataformas de datos, portales de clientes y paneles seguros construidos con escalabilidad y seguridad en mente.",
-                "service4-tag1": "Plataformas Web",
-                "service4-tag2": "Sistemas de Datos",
-                "service4-tag3": "Portales Seguros",
-                "service5-title": "Ciberseguridad y Protección de Datos",
-                "service5-desc": "Auditorías de seguridad integrales, estrategias de protección de datos, marcos de cumplimiento y planificación de respuesta a incidentes.",
-                "service5-tag1": "Auditorías de Seguridad",
-                "service5-tag2": "Protección de Datos",
-                "service5-tag3": "Cumplimiento",
-                "service6-title": "Consultoría Estratégica",
-                "service6-desc": "Hojas de ruta de transformación digital, desarrollo de estrategias de datos, gestión del cambio organizacional y asesoría en innovación.",
-                "service6-tag1": "Transformación Digital",
-                "service6-tag2": "Estrategia",
-                "service6-tag3": "Innovación",
-                "marquee1": "Precisión de Grado de Auditoría",
-                "marquee2": "Seguridad Empresarial",
-                "marquee3": "Análisis en Tiempo Real",
-                "marquee4": "Ideas Impulsadas por IA",
-                "marquee5": "Cumplimiento Regulatorio",
-                "marquee6": "Modelado Predictivo",
-                
+                "service2-title": "Inteligencia Artificial",
+                "service2-desc": "Automatización de IA práctica y sistemas de apoyo a la decisión.",
+                "service2-tag1": "Automatización IA",
+                "service2-tag2": "Apoyo a Decisiones",
+                "service2-tag3": "Modelos ML",
+                "service3-title": "Desarrollo de Software y Web",
+                "service3-desc": "Plataformas digitales escalables y aplicaciones empresariales a medida.",
+                "service3-tag1": "Plataformas Web",
+                "service3-tag2": "Apps Empresariales",
+                "service3-tag3": "APIs e Integraciones",
+                "service4-title": "Consultoría Empresarial",
+                "service4-desc": "Asesoría estratégica, optimización operativa y claridad financiera.",
+                "service4-tag1": "Estrategia",
+                "service4-tag2": "Operaciones",
+                "service4-tag3": "Claridad Financiera",
+                "service5-title": "Investigación de Mercado",
+                "service5-desc": "Inteligencia competitiva granular e insights de entrada a mercados regionales.",
+                "service5-tag1": "Inteligencia Competitiva",
+                "service5-tag2": "Entrada de Mercado",
+                "service5-tag3": "Insights Regionales",
+                "service6-title": "Marketing",
+                "service6-desc": "Posicionamiento de marca basado en datos y ejecución de crecimiento B2B.",
+                "service6-tag1": "Posicionamiento de Marca",
+                "service6-tag2": "Crecimiento B2B",
+                "service6-tag3": "Campañas",
+                "marquee1": "Inteligencia de Datos Globales",
+                "marquee2": "Decisiones con IA",
+                "marquee3": "Asesoría Estratégica",
+                "marquee4": "Insights de Entrada de Mercado",
+                "marquee5": "Ingeniería Escalable",
+                "marquee6": "Ejecución de Crecimiento B2B",
+
                 // Process Section
-                "process-title": "Cómo Trabaja ANDEDA",
+                "process-title": "Cómo Trabaja Andeda",
                 "step1-title": "Descubrimiento y Análisis",
-                "step1-desc": "Comenzamos con un análisis integral de sus necesidades comerciales, panorama de datos y requisitos de cumplimiento.",
-                "step2-title": "Evaluación de Datos y Riesgos",
-                "step2-desc": "Nuestro equipo realiza una auditoría de datos exhaustiva y una evaluación de riesgos para identificar oportunidades y vulnerabilidades.",
-                "step3-title": "Diseño de IA y Sistema",
-                "step3-desc": "Diseñamos soluciones de IA personalizadas y arquitecturas de sistema adaptadas a sus requisitos operativos específicos.",
+                "step1-desc": "Comenzamos con un análisis integral de sus objetivos comerciales, panorama de datos y prioridades de crecimiento.",
+                "step2-title": "Evaluación de Datos y Mercado",
+                "step2-desc": "Nuestro equipo realiza una auditoría de datos y una evaluación de mercado exhaustivas para identificar oportunidades, riesgos y puntos de entrada.",
+                "step3-title": "Estrategia y Diseño de Sistemas",
+                "step3-desc": "Diseñamos estrategias, soluciones de IA y arquitecturas de sistema a medida, alineadas con sus realidades operativas.",
                 "step4-title": "Implementación",
-                "step4-desc": "Implementación sin problemas de plataformas de análisis, agentes de IA y sistemas de auditoría con una interrupción mínima de sus operaciones.",
+                "step4-desc": "Despliegue fluido de plataformas analíticas, sistemas de IA y productos digitales con mínima disrupción operativa.",
                 "step5-title": "Optimización Continua",
-                "step5-desc": "Monitoreo, optimización y actualizaciones continuas para garantizar que sus sistemas sigan siendo efectivos y conformes.",
-                
+                "step5-desc": "Monitoreo, optimización y refinamiento continuos para asegurar que sus sistemas sigan entregando crecimiento decisivo.",
+
                 // Benefits Section
-                "benefits-title": "Por Qué Elegir ANDEDA",
-                "benefit1-title": "Toma de Decisiones Basada en Datos",
-                "benefit1-desc": "Transforme datos sin procesar en conocimientos prácticos que impulsen el crecimiento y la eficiencia operativa.",
-                "benefit2-title": "Precisión de Grado de Auditoría",
-                "benefit2-desc": "Precisión de grado financiero en todos los análisis con trazabilidad y documentación completas.",
+                "benefits-title": "Por Qué Elegir Andeda",
+                "benefit1-title": "Decisiones Basadas en Datos",
+                "benefit1-desc": "Transforme datos sin procesar en insights accionables que impulsen el crecimiento y la eficiencia operativa.",
+                "benefit2-title": "Precisión Defendible",
+                "benefit2-desc": "Metodología transparente y precisión de nivel auditoría en cada análisis y recomendación.",
                 "benefit3-title": "Seguro por Diseño",
-                "benefit3-desc": "Protocolos de seguridad de nivel empresarial integrados en cada solución desde el principio.",
-                "benefit4-title": "Ideas Impulsadas por IA",
-                "benefit4-desc": "Aproveche agentes de IA autónomos para monitoreo en tiempo real y análisis predictivo.",
-                "benefit5-title": "Mentalidad de Cumplimiento",
-                "benefit5-desc": "Cumplimiento integrado con regulaciones financieras y estándares específicos de la industria.",
-                "benefit6-title": "Enfoque de Asociación",
+                "benefit3-desc": "Protocolos de seguridad de nivel empresarial integrados en cada solución desde cero.",
+                "benefit4-title": "IA Aplicada",
+                "benefit4-desc": "Automatización de IA práctica y sistemas de apoyo a la decisión que generan valor real y medible.",
+                "benefit5-title": "Alcance Global y Regional",
+                "benefit5-desc": "Con sede en Malabo, entregamos insights comparables internacionalmente a través de mercados.",
+                "benefit6-title": "Enfoque de Partnership",
                 "benefit6-desc": "Trabajamos como una extensión de su equipo, asegurando éxito a largo plazo y entrega continua de valor.",
-                
+
                 // Industries Section
                 "industries-title": "Industrias que Servimos",
                 "industry1-title": "Finanzas y Banca",
-                "industry1-desc": "Análisis de riesgo, cumplimiento regulatorio, detección de fraude, trazas de auditoría, optimización de servicio público",
+                "industry1-desc": "Análisis de riesgo, cumplimiento regulatorio, detección de fraude, optimización de desempeño.",
                 "industry2-title": "Energía y Petróleo",
-                "industry2-desc": "Análisis operativo, cumplimiento, mantenimiento predictivo",
+                "industry2-desc": "Analítica operativa, cumplimiento y mantenimiento predictivo.",
                 "industry3-title": "Deportes y Medios",
-                "industry3-desc": "Análisis de rendimiento, compromiso de fanáticos, optimización de ingresos",
+                "industry3-desc": "Analítica de desempeño, engagement de aficionados y optimización de ingresos.",
                 "industry4-title": "Empresas y Corporaciones",
-                "industry4-desc": "Inteligencia empresarial, automatización de procesos, ideas estratégicas",
-                
+                "industry4-desc": "Inteligencia empresarial, automatización de procesos e insights estratégicos.",
+
                 // Contact Section
                 "contact-title": "Solicitar una Consulta",
                 "contact-subtitle": "Póngase en Contacto",
-                "contact-description": "¿Listo para transformar su empresa con inteligencia basada en datos? Contacte a nuestro equipo para una consulta confidencial.",
+                "contact-description": "¿Listo para convertir datos globales en crecimiento decisivo? Contacte a nuestro equipo para una consulta confidencial.",
                 "contact-address-label": "Sede Corporativa",
                 "contact-phone-label": "Teléfono",
                 "contact-email-label": "Correo Electrónico",
@@ -2193,25 +2291,25 @@
                 "form-company-label": "Empresa *",
                 "form-service-label": "Interés en Servicio",
                 "form-service-default": "Seleccione un servicio",
-                "service-option1": "Análisis de Datos y Paneles",
-                "service-option2": "Auditoría Interna y Externa",
-                "service-option3": "Agentes de IA y Aprendizaje Automático",
-                "service-option4": "Desarrollo Full-Stack",
-                "service-option5": "Ciberseguridad y Protección de Datos",
-                "service-option6": "Consultoría Estratégica",
+                "service-option1": "Análisis de Datos",
+                "service-option2": "Inteligencia Artificial",
+                "service-option3": "Desarrollo de Software y Web",
+                "service-option4": "Consultoría Empresarial",
+                "service-option5": "Investigación de Mercado",
+                "service-option6": "Marketing",
                 "form-message-label": "¿Cómo podemos ayudar? *",
-                "form-message-placeholder": "Cuéntenos sobre sus necesidades de datos, auditoría o IA...",
+                "form-message-placeholder": "Cuéntenos sobre sus objetivos de datos, IA o crecimiento...",
                 "form-submit-btn": "Enviar Solicitud",
-                
+
                 // Footer Section
-                "footer-description": "Una empresa analítica y de consultoría de alta confianza que ayuda a las empresas a tomar decisiones basadas en datos, conformes e inteligentes.",
+                "footer-description": "Una firma internacional de consultoría tecnológica y empresarial con sede en Malabo, Guinea Ecuatorial — convirtiendo datos globales en crecimiento decisivo.",
                 "footer-services-title": "Servicios",
-                "footer-service1": "Análisis de Datos y Paneles",
-                "footer-service2": "Auditoría Interna y Externa",
-                "footer-service3": "Agentes de IA y Aprendizaje Automático",
-                "footer-service4": "Desarrollo Full-Stack",
-                "footer-service5": "Ciberseguridad y Protección de Datos",
-                "footer-service6": "Consultoría Estratégica",
+                "footer-service1": "Análisis de Datos",
+                "footer-service2": "Inteligencia Artificial",
+                "footer-service3": "Desarrollo de Software y Web",
+                "footer-service4": "Consultoría Empresarial",
+                "footer-service5": "Investigación de Mercado",
+                "footer-service6": "Marketing",
                 "footer-industries-title": "Industrias",
                 "footer-industry1": "Finanzas y Banca",
                 "footer-industry2": "Energía y Petróleo",
@@ -2233,122 +2331,122 @@
                 "nav-services": "Services",
                 "nav-process": "Processus",
                 "nav-contact": "Contact",
-                
+
                 // Hero Section
-                "hero-title": "Décisions Basées sur les Données avec une Précision <span style='color: var(--accent-color);'>de Niveau Audit</span>",
-                "hero-subtitle": "ANDEDA combine des analyses avancées, une expertise professionnelle en audit et des agents IA autonomes pour aider les entreprises à prendre des décisions intelligentes et conformes.",
+                "hero-title": "Transformer les Données Mondiales en <span class='accent'>Croissance Décisive.</span>",
+                "hero-subtitle": "Basée à Malabo, en Guinée Équatoriale, <strong>Andeda S.L.</strong> est une firme internationale de conseil en technologie et en entreprise offrant Analyse de Données, Intelligence Artificielle, Développement Logiciel & Web, Marketing et Étude de Marché aux organisations ambitieuses du monde entier.",
                 "hero-cta1": "Demander une Consultation",
                 "hero-cta2": "Explorer Nos Services",
-                
+
                 // About Section
-                "about-title": "À Propos de Nous",
-                "about-text1": "ANDEDA est une firme analytique et de conseil de haute confiance qui aide les entreprises, les institutions financières et les organisations à prendre des décisions basées sur les données, conformes et intelligentes.",
-                "about-text2": "Nous combinons des analyses avancées avec une expertise professionnelle en audit et des agents IA autonomes pour fournir des solutions de niveau entreprise pour les défis commerciaux les plus exigeants.",
-                "about-text3": "Notre proposition de valeur unique se situe à l'intersection de la science des données, de la conformité réglementaire et de la technologie IA de pointe.",
+                "about-title": "À Propos d'Andeda S.L.",
+                "about-text1": "Basée à Malabo, en Guinée Équatoriale, Andeda S.L. est une firme internationale de conseil en technologie et en entreprise offrant Analyse de Données, Intelligence Artificielle, Développement Logiciel & Web, Marketing et Étude de Marché aux organisations ambitieuses du monde entier.",
+                "about-text2": "Nous réunissons des stratèges senior, des data scientists, des ingénieurs et des analystes de marché pour convertir des données mondiales complexes en croissance décisive — mesurable, défendable et conçue pour évoluer entre les marchés.",
+                "about-text3": "De la Guinée Équatoriale aux marchés internationaux, notre travail relie l'analyse rigoureuse et l'exécution pratique afin que chaque recommandation se traduise en résultats commerciaux.",
                 "about-more-btn": "Plus sur Nous",
                 "about-mission-title": "Notre Mission",
-                "about-mission": "Donner aux organisations les moyens d'agir grâce à une intelligence des données de niveau audit qui favorise la conformité, atténue les risques et révèle des opportunités commerciales transformatrices.",
+                "about-mission": "Donner aux organisations ambitieuses les données, l'intelligence et l'ingénierie nécessaires pour transformer la complexité mondiale en croissance décisive et mesurable.",
                 "about-values-title": "Nos Valeurs",
-                "about-value1-title": "Intégrité:",
-                "about-value1-desc": "Nous maintenons les normes éthiques les plus élevées dans tous nos engagements",
-                "about-value2-title": "Précision:",
-                "about-value2-desc": "Précision de niveau audit dans chaque analyse et recommandation",
-                "about-value3-title": "Innovation:",
-                "about-value3-desc": "Exploiter les technologies de pointe en IA et analyse",
-                "about-value4-title": "Collaboration:",
-                "about-value4-desc": "Travailler comme une extension de votre équipe pour atteindre des objectifs communs",
-                "about-value5-title": "Confidentialité:",
-                "about-value5-desc": "Discrétion absolue avec les informations commerciales sensibles",
+                "about-value1-title": "Intégrité :",
+                "about-value1-desc": "Nous maintenons les normes éthiques les plus élevées dans chaque engagement et chaque jeu de données.",
+                "about-value2-title": "Précision :",
+                "about-value2-desc": "Analyse défendable, méthodologie transparente et précision de niveau audit.",
+                "about-value3-title": "Innovation :",
+                "about-value3-desc": "IA appliquée et ingénierie moderne, déployées là où elles créent une valeur réelle.",
+                "about-value4-title": "Partenariat :",
+                "about-value4-desc": "Nous opérons comme une extension de votre équipe, pas comme un fournisseur externe.",
+                "about-value5-title": "Confidentialité :",
+                "about-value5-desc": "Discrétion absolue avec les informations commerciales et opérationnelles sensibles.",
                 "about-history-title": "Notre Histoire",
-                "about-history": "Fondée en 2025 par une équipe d'anciens auditeurs des Big Four et de scientifiques des données, ANDEDA a grandi pour servir plus de 250 clients entreprises dans de multiples industries. Notre mélange unique de rigueur d'audit et d'innovation en science des données nous a positionnés comme leaders dans le domaine émergent de l'analyse de conformité intelligente.",
-                "about-certs-title": "Certifications et Partenariats",
-                "about-certs": "Nous détenons des certifications ISO 27001 (Sécurité de l'Information), ISO 9001 (Gestion de la Qualité) et maintenons des partenariats avec des fournisseurs de technologie de premier plan dont Microsoft, AWS et Tableau.",
+                "about-history": "Fondée et basée à Malabo, en Guinée Équatoriale, Andeda S.L. est devenue un partenaire de conseil international pour les organisations ambitieuses des secteurs financier, énergétique, médiatique et entrepreneurial. Notre combinaison de présence régionale et d'exécution mondiale nous permet de livrer des analyses à la fois ancrées localement et comparées internationalement.",
+                "about-certs-title": "Technologie et Partenariats",
+                "about-certs": "Nous travaillons avec les principales plateformes technologiques — notamment Microsoft Azure, Amazon Web Services, Google Cloud et les stacks modernes open-source de données et d'IA — pour livrer des solutions sécurisées, évolutives et conçues pour s'intégrer aux systèmes que vous exploitez déjà.",
                 "stat1-label": "Clients Entreprises",
                 "stat2-label": "Projets Terminés",
                 "stat3-label": "Modèles IA Déployés",
-                
+
                 // Services Section
-                "services-title": "Nos Services Principaux",
-                "service1-title": "Analyse de Données et Tableaux de Bord",
-                "service1-desc": "Business intelligence, analyse financière, tableaux de bord KPI et solutions d'analyse prédictive adaptées aux besoins de votre entreprise.",
+                "services-title": "Nos Piliers Clés",
+                "service1-title": "Analyse de Données",
+                "service1-desc": "Intelligence d'affaires actionable et modélisation prédictive.",
                 "service1-tag1": "Tableaux de Bord BI",
-                "service1-tag2": "Analyse Prédictive",
+                "service1-tag2": "Modélisation Prédictive",
                 "service1-tag3": "Suivi KPI",
-                "service2-title": "Audit Interne et Externe",
-                "service2-desc": "Audits internes assistés par IA, analyse de conformité et de risque, automatisation des audits financiers et services de préparation réglementaire.",
-                "service2-tag1": "Analyse des Risques",
-                "service2-tag2": "Conformité",
-                "service2-tag3": "Automatisation des Audits",
-                "service3-title": "Agents IA et Apprentissage Automatique",
-                "service3-desc": "Agents d'audit IA autonomes, bots de surveillance financière, modèles de détection des risques et solutions ML personnalisées pour les défis des entreprises.",
-                "service3-tag1": "Agents IA",
-                "service3-tag2": "Modèles ML",
-                "service3-tag3": "Automatisation",
-                "service4-title": "Développement Full-Stack",
-                "service4-desc": "Sites web d'entreprise, plateformes de données, portails clients et tableaux de bord sécurisés construits avec évolutivité et sécurité à l'esprit.",
-                "service4-tag1": "Plateformes Web",
-                "service4-tag2": "Systèmes de Données",
-                "service4-tag3": "Portails Sécurisés",
-                "service5-title": "Cybersécurité et Protection des Données",
-                "service5-desc": "Audits de sécurité complets, stratégies de protection des données, cadres de conformité et planification de réponse aux incidents.",
-                "service5-tag1": "Audits de Sécurité",
-                "service5-tag2": "Protection des Données",
-                "service5-tag3": "Conformité",
-                "service6-title": "Conseil Stratégique",
-                "service6-desc": "Feuilles de route de transformation numérique, développement de stratégie de données, gestion du changement organisationnel et conseil en innovation.",
-                "service6-tag1": "Transformation Numérique",
-                "service6-tag2": "Stratégie",
-                "service6-tag3": "Innovation",
-                "marquee1": "Précision de Niveau Audit",
-                "marquee2": "Sécurité Entreprise",
-                "marquee3": "Analyse en Temps Réel",
-                "marquee4": "Informations Propulsées par IA",
-                "marquee5": "Conformité Règlementaire",
-                "marquee6": "Modélisation Prédictive",
-                
+                "service2-title": "Intelligence Artificielle",
+                "service2-desc": "Automatisation IA pratique et systèmes d'aide à la décision.",
+                "service2-tag1": "Automatisation IA",
+                "service2-tag2": "Aide à la Décision",
+                "service2-tag3": "Modèles ML",
+                "service3-title": "Développement Logiciel & Web",
+                "service3-desc": "Plateformes numériques évolutives et applications d'entreprise sur mesure.",
+                "service3-tag1": "Plateformes Web",
+                "service3-tag2": "Apps d'Entreprise",
+                "service3-tag3": "API et Intégrations",
+                "service4-title": "Conseil en Entreprise",
+                "service4-desc": "Conseil stratégique, optimisation opérationnelle et clarté financière.",
+                "service4-tag1": "Stratégie",
+                "service4-tag2": "Opérations",
+                "service4-tag3": "Clarté Financière",
+                "service5-title": "Étude de Marché",
+                "service5-desc": "Intelligence concurrentielle granulaire et analyses d'entrée sur les marchés régionaux.",
+                "service5-tag1": "Intelligence Concurrentielle",
+                "service5-tag2": "Entrée de Marché",
+                "service5-tag3": "Analyses Régionales",
+                "service6-title": "Marketing",
+                "service6-desc": "Positionnement de marque basé sur les données et exécution de croissance B2B.",
+                "service6-tag1": "Positionnement de Marque",
+                "service6-tag2": "Croissance B2B",
+                "service6-tag3": "Campagnes",
+                "marquee1": "Intelligence de Données Mondiales",
+                "marquee2": "Décisions Pilotées par l'IA",
+                "marquee3": "Conseil Stratégique",
+                "marquee4": "Analyses d'Entrée de Marché",
+                "marquee5": "Ingénierie Évolutive",
+                "marquee6": "Exécution de Croissance B2B",
+
                 // Process Section
-                "process-title": "Comment ANDEDA Travaille",
+                "process-title": "Comment Andeda Travaille",
                 "step1-title": "Découverte et Analyse",
-                "step1-desc": "Nous commençons par une analyse complète de vos besoins commerciaux, paysage de données et exigences de conformité.",
-                "step2-title": "Évaluation des Données et des Risques",
-                "step2-desc": "Notre équipe effectue un audit de données approfondi et une évaluation des risques pour identifier les opportunités et les vulnérabilités.",
-                "step3-title": "Conception IA et Système",
-                "step3-desc": "Nous concevons des solutions IA personnalisées et des architectures système adaptées à vos exigences opérationnelles spécifiques.",
+                "step1-desc": "Nous commençons par une analyse complète de vos objectifs commerciaux, de votre paysage de données et de vos priorités de croissance.",
+                "step2-title": "Évaluation des Données et du Marché",
+                "step2-desc": "Notre équipe effectue un audit approfondi des données et une évaluation du marché pour identifier les opportunités, les risques et les points d'entrée.",
+                "step3-title": "Stratégie et Conception Système",
+                "step3-desc": "Nous concevons des stratégies, des solutions IA et des architectures système adaptées à vos réalités opérationnelles.",
                 "step4-title": "Mise en Œuvre",
-                "step4-desc": "Déploiement transparent des plateformes d'analyse, agents IA et systèmes d'audit avec une perturbation minimale de vos opérations.",
+                "step4-desc": "Déploiement fluide de plateformes analytiques, de systèmes IA et de produits numériques avec une perturbation opérationnelle minimale.",
                 "step5-title": "Optimisation Continue",
-                "step5-desc": "Surveillance, optimisation et mises à jour continues pour garantir que vos systèmes restent efficaces et conformes.",
-                
+                "step5-desc": "Surveillance, optimisation et affinement continus pour garantir que vos systèmes continuent de produire une croissance décisive.",
+
                 // Benefits Section
-                "benefits-title": "Pourquoi Choisir ANDEDA",
-                "benefit1-title": "Prise de Décision Basée sur les Données",
+                "benefits-title": "Pourquoi Choisir Andeda",
+                "benefit1-title": "Décisions Basées sur les Données",
                 "benefit1-desc": "Transformez les données brutes en informations exploitables qui stimulent la croissance et l'efficacité opérationnelle.",
-                "benefit2-title": "Précision de Niveau Audit",
-                "benefit2-desc": "Précision de niveau financier dans toutes les analyses avec traçabilité et documentation complètes.",
+                "benefit2-title": "Précision Défendable",
+                "benefit2-desc": "Méthodologie transparente et précision de niveau audit dans chaque analyse et recommandation.",
                 "benefit3-title": "Sécurisé par Conception",
                 "benefit3-desc": "Protocoles de sécurité de niveau entreprise intégrés dans chaque solution dès le départ.",
-                "benefit4-title": "Informations Propulsées par IA",
-                "benefit4-desc": "Tirez parti des agents IA autonomes pour la surveillance en temps réel et l'analyse prédictive.",
-                "benefit5-title": "État d'Esprit de Conformité",
-                "benefit5-desc": "Conformité intégrée avec les réglementations financières et les normes spécifiques à l'industrie.",
+                "benefit4-title": "IA Appliquée",
+                "benefit4-desc": "Automatisation IA pratique et systèmes d'aide à la décision qui créent une valeur réelle et mesurable.",
+                "benefit5-title": "Portée Mondiale et Régionale",
+                "benefit5-desc": "Basée à Malabo, nous livrons des analyses comparées internationalement à travers les marchés.",
                 "benefit6-title": "Approche de Partenariat",
                 "benefit6-desc": "Nous travaillons comme une extension de votre équipe, assurant le succès à long terme et la livraison continue de valeur.",
-                
+
                 // Industries Section
                 "industries-title": "Industries que Nous Servons",
                 "industry1-title": "Finance et Banque",
-                "industry1-desc": "Analyse des risques, conformité règlementaire, détection de fraude, pistes d'audit, optimisation des services publics",
+                "industry1-desc": "Analyse des risques, conformité réglementaire, détection de fraude, optimisation des performances.",
                 "industry2-title": "Énergie et Pétrole",
-                "industry2-desc": "Analyse opérationnelle, conformité, maintenance prédictive",
+                "industry2-desc": "Analytique opérationnelle, conformité et maintenance prédictive.",
                 "industry3-title": "Sports et Médias",
-                "industry3-desc": "Analyse de performance, engagement des fans, optimisation des revenus",
+                "industry3-desc": "Analytique de performance, engagement des fans et optimisation des revenus.",
                 "industry4-title": "Entreprises et Corporations",
-                "industry4-desc": "Business intelligence, automatisation des processus, informations stratégiques",
-                
+                "industry4-desc": "Intelligence d'affaires, automatisation des processus et analyses stratégiques.",
+
                 // Contact Section
                 "contact-title": "Demander une Consultation",
                 "contact-subtitle": "Entrer en Contact",
-                "contact-description": "Prêt à transformer votre entreprise avec une intelligence basée sur les données? Contactez notre équipe pour une consultation confidentielle.",
+                "contact-description": "Prêt à transformer les données mondiales en croissance décisive ? Contactez notre équipe pour une consultation confidentielle.",
                 "contact-address-label": "Siège Social",
                 "contact-phone-label": "Téléphone",
                 "contact-email-label": "Email",
@@ -2357,25 +2455,25 @@
                 "form-company-label": "Entreprise *",
                 "form-service-label": "Intérêt pour le Service",
                 "form-service-default": "Sélectionnez un service",
-                "service-option1": "Analyse de Données et Tableaux de Bord",
-                "service-option2": "Audit Interne et Externe",
-                "service-option3": "Agents IA et Apprentissage Automatique",
-                "service-option4": "Développement Full-Stack",
-                "service-option5": "Cybersécurité et Protection des Données",
-                "service-option6": "Conseil Stratégique",
-                "form-message-label": "Comment pouvons-nous aider? *",
-                "form-message-placeholder": "Parlez-nous de vos besoins en données, audit ou IA...",
+                "service-option1": "Analyse de Données",
+                "service-option2": "Intelligence Artificielle",
+                "service-option3": "Développement Logiciel & Web",
+                "service-option4": "Conseil en Entreprise",
+                "service-option5": "Étude de Marché",
+                "service-option6": "Marketing",
+                "form-message-label": "Comment pouvons-nous aider ? *",
+                "form-message-placeholder": "Parlez-nous de vos objectifs en données, IA ou croissance...",
                 "form-submit-btn": "Soumettre la Demande",
-                
+
                 // Footer Section
-                "footer-description": "Une firme analytique et de conseil de haute confiance qui aide les entreprises à prendre des décisions basées sur les données, conformes et intelligentes.",
+                "footer-description": "Une firme internationale de conseil en technologie et en entreprise basée à Malabo, en Guinée Équatoriale — transformant les données mondiales en croissance décisive.",
                 "footer-services-title": "Services",
-                "footer-service1": "Analyse de Données et Tableaux de Bord",
-                "footer-service2": "Audit Interne et Externe",
-                "footer-service3": "Agents IA et Apprentissage Automatique",
-                "footer-service4": "Développement Full-Stack",
-                "footer-service5": "Cybersécurité et Protection des Données",
-                "footer-service6": "Conseil Stratégique",
+                "footer-service1": "Analyse de Données",
+                "footer-service2": "Intelligence Artificielle",
+                "footer-service3": "Développement Logiciel & Web",
+                "footer-service4": "Conseil en Entreprise",
+                "footer-service5": "Étude de Marché",
+                "footer-service6": "Marketing",
                 "footer-industries-title": "Industries",
                 "footer-industry1": "Finance et Banque",
                 "footer-industry2": "Énergie et Pétrole",
@@ -2384,7 +2482,7 @@
                 "footer-industry5": "Entreprises",
                 "footer-contact-title": "Contact",
                 "footer-address": "Banapa, Malabo, Guinée Équatoriale",
-                "footer-hours": "Lun-Ven: 9:00 AM - 5:00 PM",
+                "footer-hours": "Lun-Ven : 9h00 - 17h00",
                 "footer-rights": "Tous droits réservés.",
                 "footer-privacy": "Politique de Confidentialité",
                 "footer-terms": "Conditions de Service",
@@ -2398,22 +2496,22 @@
         // Language change function
         function changeLanguage(lang) {
             if (!translations[lang]) return;
-            
+
             currentLang = lang;
-            
+
             // Update all elements with data-translate attribute
             document.querySelectorAll('[data-translate]').forEach(element => {
                 const key = element.getAttribute('data-translate');
                 if (translations[lang][key]) {
-                    // Handle HTML content for elements that contain HTML
-                    if (element.tagName === 'H1' || element.tagName === 'SPAN') {
+                    // Handle HTML content for elements that may contain HTML
+                    if (element.tagName === 'H1' || element.tagName === 'SPAN' || element.tagName === 'P' || element.tagName === 'OPTION') {
                         element.innerHTML = translations[lang][key];
                     } else {
                         element.textContent = translations[lang][key];
                     }
                 }
             });
-            
+
             // Update placeholder attributes
             document.querySelectorAll('[data-translate-placeholder]').forEach(element => {
                 const key = element.getAttribute('data-translate-placeholder');
@@ -2421,25 +2519,25 @@
                     element.setAttribute('placeholder', translations[lang][key]);
                 }
             });
-            
+
             // Update current language display
             const languageNames = {
                 'en': 'English',
                 'es': 'Español',
                 'fr': 'Français'
             };
-            
+
             const currentLanguageElement = document.getElementById('currentLanguage');
             const mobileCurrentLanguageElement = document.getElementById('mobileCurrentLanguage');
-            
+
             if (currentLanguageElement) {
                 currentLanguageElement.textContent = languageNames[lang];
             }
-            
+
             if (mobileCurrentLanguageElement) {
                 mobileCurrentLanguageElement.textContent = languageNames[lang];
             }
-            
+
             // Update active class in language dropdowns
             document.querySelectorAll('.language-option').forEach(option => {
                 option.classList.remove('active');
@@ -2447,16 +2545,16 @@
                     option.classList.add('active');
                 }
             });
-            
+
             // Update form hidden language field
             const languageField = document.querySelector('input[name="_language"]');
             if (languageField) {
                 languageField.value = lang;
             }
-            
+
             // Show notification
             showTranslationNotification(lang);
-            
+
             // Save language preference to localStorage
             localStorage.setItem('preferredLanguage', lang);
         }
@@ -2469,11 +2567,11 @@
                 'es': 'Idioma cambiado a Español',
                 'fr': 'Langue changée en Français'
             };
-            
+
             if (notification && messages[lang]) {
                 notification.textContent = messages[lang];
                 notification.style.display = 'block';
-                
+
                 setTimeout(() => {
                     notification.style.display = 'none';
                 }, 3000);
@@ -2483,14 +2581,14 @@
         // Mobile Navigation Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mainNav = document.getElementById('mainNav');
-        
+
         mobileMenuBtn.addEventListener('click', () => {
             mainNav.classList.toggle('active');
-            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
-                ? '<i class="fas fa-times"></i>' 
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active')
+                ? '<i class="fas fa-times"></i>'
                 : '<i class="fas fa-bars"></i>';
         });
-        
+
         // Close mobile menu when clicking on a link
         const navLinks = document.querySelectorAll('nav a');
         navLinks.forEach(link => {
@@ -2499,29 +2597,29 @@
                 mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
             });
         });
-        
+
         // Header scroll effect
         const header = document.getElementById('header');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 100) {
+            if (window.scrollY > 80) {
                 header.classList.add('scrolled');
             } else {
                 header.classList.remove('scrolled');
             }
         });
-        
+
         // Language dropdown functionality
         const languageBtn = document.getElementById('languageBtn');
         const languageDropdown = document.getElementById('languageDropdown');
         const mobileLanguageBtn = document.getElementById('mobileLanguageBtn');
         const mobileLanguageDropdown = document.getElementById('mobileLanguageDropdown');
-        
+
         if (languageBtn && languageDropdown) {
             languageBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 languageDropdown.classList.toggle('visible');
             });
-            
+
             document.querySelectorAll('.language-option').forEach(option => {
                 option.addEventListener('click', (e) => {
                     e.preventDefault();
@@ -2530,13 +2628,13 @@
                     languageDropdown.classList.remove('visible');
                 });
             });
-            
+
             // Close dropdown when clicking outside
             document.addEventListener('click', () => {
                 languageDropdown.classList.remove('visible');
             });
         }
-        
+
         // Mobile language selector
         function checkMobile() {
             const mobileLanguageSelector = document.getElementById('mobileLanguageSelector');
@@ -2546,15 +2644,15 @@
                 mobileLanguageSelector.style.display = 'none';
             }
         }
-        
+
         window.addEventListener('load', checkMobile);
         window.addEventListener('resize', checkMobile);
-        
+
         // Animated statistics counter
         const stat1 = document.getElementById('stat1');
         const stat2 = document.getElementById('stat2');
         const stat3 = document.getElementById('stat3');
-        
+
         function animateCounter(element, target) {
             let current = 0;
             const increment = target / 100;
@@ -2568,7 +2666,7 @@
                 }
             }, 20);
         }
-        
+
         // Trigger counter animation when element is in viewport
         function isElementInViewport(el) {
             const rect = el.getBoundingClientRect();
@@ -2577,9 +2675,9 @@
                 rect.bottom >= 0
             );
         }
-        
+
         let statsAnimated = false;
-        
+
         function checkStatsAnimation() {
             if (isElementInViewport(stat1) && !statsAnimated) {
                 animateCounter(stat1, 250);
@@ -2588,30 +2686,30 @@
                 statsAnimated = true;
             }
         }
-        
+
         window.addEventListener('scroll', checkStatsAnimation);
         window.addEventListener('load', checkStatsAnimation);
-        
+
         // More Details Button Functionality
         const aboutDetailsBtn = document.getElementById('aboutDetailsBtn');
         const aboutDetailsContent = document.getElementById('aboutDetailsContent');
-        
+
         if (aboutDetailsBtn && aboutDetailsContent) {
             aboutDetailsBtn.addEventListener('click', () => {
                 aboutDetailsContent.classList.toggle('expanded');
-                aboutDetailsBtn.innerHTML = aboutDetailsContent.classList.contains('expanded') 
-                    ? '<i class="fas fa-chevron-up"></i> Show Less' 
+                aboutDetailsBtn.innerHTML = aboutDetailsContent.classList.contains('expanded')
+                    ? '<i class="fas fa-chevron-up"></i> Show Less'
                     : '<i class="fas fa-chevron-down"></i> More About Us';
             });
         }
-        
+
         // Contact Form Handling
         const consultationForm = document.getElementById('consultationForm');
         const formStatus = document.getElementById('formStatus');
-        
+
         consultationForm.addEventListener('submit', function(e) {
             e.preventDefault();
-            
+
             // Get form values for validation
             const name = document.getElementById('name').value.trim();
             const email = document.getElementById('email').value.trim();
@@ -2619,7 +2717,7 @@
             const message = document.getElementById('message').value.trim();
             const submitBtn = consultationForm.querySelector('button[type="submit"]');
             const originalBtnText = submitBtn.innerHTML;
-            
+
             // Validation
             if (!name || !email || !company || !message) {
                 formStatus.textContent = 'Please fill in all required fields.';
@@ -2628,7 +2726,7 @@
                 formStatus.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 return;
             }
-            
+
             // Email validation
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!emailRegex.test(email)) {
@@ -2638,19 +2736,19 @@
                 formStatus.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 return;
             }
-            
+
             // Show loading state
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
             submitBtn.style.opacity = '0.7';
-            
+
             formStatus.textContent = 'Sending your request...';
             formStatus.className = 'form-status sending';
             formStatus.style.display = 'block';
-            
+
             // Prepare form data
             const formData = new FormData(this);
-            
+
             // Send to Formspree
             fetch(this.action, {
                 method: 'POST',
@@ -2664,7 +2762,7 @@
                     formStatus.textContent = 'Thank you! Your consultation request has been submitted. Our team will contact you within 24 hours.';
                     formStatus.className = 'form-status success';
                     consultationForm.reset();
-                    
+
                     // Reset button after 5 seconds
                     setTimeout(() => {
                         submitBtn.disabled = false;
@@ -2678,35 +2776,34 @@
             .catch(error => {
                 formStatus.textContent = 'There was an error submitting your request. Please try again or contact us directly.';
                 formStatus.className = 'form-status error';
-                
+
                 // Reset button
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnText;
                 submitBtn.style.opacity = '1';
             });
         });
-        
+
         // Smooth scrolling for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
                 const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                
+                if (targetId === '#' || !targetId) return;
+
                 const targetElement = document.querySelector(targetId);
                 if (targetElement) {
+                    e.preventDefault();
                     window.scrollTo({
-                        top: targetElement.offsetTop - 100,
+                        top: targetElement.offsetTop - 90,
                         behavior: 'smooth'
                     });
                 }
             });
         });
-        
+
         // Animate floating shapes
         const shapes = document.querySelectorAll('.shape');
-        
+
         function animateShapes() {
             shapes.forEach((shape, index) => {
                 if (index === 0) {
@@ -2717,29 +2814,29 @@
                     shape.style.transform = `translate(${Math.sin(Date.now() / 5000) * 15}px, ${Math.cos(Date.now() / 5000) * 15}px)`;
                 }
             });
-            
+
             requestAnimationFrame(animateShapes);
         }
-        
+
         if (shapes.length > 0) {
             animateShapes();
         }
-        
+
         // Marquee animation for continuous loop
         const marquee = document.querySelector('.marquee');
         if (marquee) {
             const marqueeContent = marquee.innerHTML;
             marquee.innerHTML = marqueeContent + marqueeContent;
-            
+
             marquee.addEventListener('mouseenter', () => {
                 marquee.style.animationPlayState = 'paused';
             });
-            
+
             marquee.addEventListener('mouseleave', () => {
                 marquee.style.animationPlayState = 'running';
             });
         }
-        
+
         // Load preferred language from localStorage
         window.addEventListener('load', () => {
             const savedLang = localStorage.getItem('preferredLanguage');
